@@ -1,0 +1,1 @@
+**Having trouble?** [Let us know!](mailto:api@hellosign.com?subject=%5BHelloSign%20Embedded%5D%20Help).
