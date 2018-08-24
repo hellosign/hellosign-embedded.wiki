@@ -16,6 +16,8 @@
 
 **`new HelloSign([options])`**
 
+Any options specified when instantiating a new client instance will be used by default when calling [`client.open()`](#open).
+
 ###### Static Properties
 
 * `HelloSign.classNames` *Object* - An enum of class names used by HelloSign Embedded. 
@@ -24,33 +26,6 @@
 
 ###### Parameters
 
-* `options` *Object* (optional)
-
-###### Example
-
-```js
-const client = new HelloSign()
-```
-
-<br/>
-
-## Methods
-
-A HelloSign Embedded `client` instance has the following public methods:
-
-<br/>
-
-### open()
-
-**`client.open(url[, options])`**
-
-Opens the HelloSign Embedded signature request window with the given URL. The provided URL can either be a signature `sign_url`, a signature request template `edit_url`, or a `claim_url`. See the [HelloSign API documentation](https://app.hellosign.com/api/documentation) for more information.
-
-Emits [`open`](#event-open).
-
-###### Parameters
-
-* `url` *string* - The url to open with HelloSign Embedded.
 * `options` *Object* (optional)
 
   * `allowCancel` *boolean*
@@ -105,6 +80,32 @@ Emits [`open`](#event-open).
 
     An object used to customize the signer experience for premium users with white-labeling capabilities.
 
+###### Example
+
+```js
+const client = new HelloSign()
+```
+
+<br/>
+
+## Methods
+
+A HelloSign Embedded `client` instance has the following public methods:
+
+<br/>
+
+### open()
+
+**`client.open(url[, options])`**
+
+Opens the HelloSign Embedded signature request window with the given URL. The provided URL can either be a signature `sign_url`, a signature request template `edit_url`, or a `claim_url`. See the [HelloSign API documentation](https://app.hellosign.com/api/documentation) for more information.
+
+Emits [`open`](#event-open).
+
+###### Parameters
+
+* `url` *string* - The url to open with HelloSign Embedded.
+* `options` *Object* (optional) - See [Class: HelloSign options](#options)
 
 ###### Example
 
