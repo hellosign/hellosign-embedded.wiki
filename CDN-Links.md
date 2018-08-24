@@ -12,4 +12,4 @@ The version above is only meant for development, and is not suitable for product
 
 To load a specific version of `hellosign-embedded`, replace `2` with the version number, tag, or semver range. More information about how to use unpkg can be found [here](https://unpkg.com/).
 
-**Note:** by using a 3rd-party CDN, there can be no guarantees that the HelloSign Embedded library will always be available. Instead, we suggest you install our [npm package](https://npmjs.com/package/hellosign-embedded) or download and compile HelloSign Embedded from source on your own.
+**Note:** by using a 3rd-party CDN, there is no guarantee that the HelloSign Embedded library will always be available. Instead, we suggest you install our [npm package](https://npmjs.com/package/hellosign-embedded) or download and compile HelloSign Embedded from source on your own.
