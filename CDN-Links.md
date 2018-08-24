@@ -10,7 +10,7 @@ The version above is only meant for development, and is not suitable for product
 <script crossorigin src="https://unpkg.com/hellosign-embedded@2/umd/embedded.production.min.js"></script>
 ```
 
-To load a specific version of `hellosign-embedded`, replace `2` with the version number, tag, or semver range. More information about how to use unpkg can be found [here](https://unpkg.com/).
+To load a specific version of `hellosign-embedded`, replace `2` with the version number, tag, or semver range. Please be aware that older versions may not be supported by unpkg or may have a file structure different than described above. More information about how to use unpkg can be found [here](https://unpkg.com/).
 
 The CDN version of HelloSign Embedded is wrapped in a [UMD (Universal Module Definition)](https://github.com/umdjs/umd). It is compatible with all major module loaders, and as a fallback attaches itself to the Window:
 
