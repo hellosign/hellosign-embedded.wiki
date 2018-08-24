@@ -36,7 +36,9 @@ Any options specified when instantiating a new HelloSign Embedded client instanc
  
   * `clientId` *string*
 
-    The client ID for your API app. **Note:** This must be specified in at least one place: either here or in the `options` of `client.open()`.
+    The client ID for your API app.
+
+    **Note:** This must be specified in at least one place: either here or in the `options` of `client.open()`.
 
   * `container` *HTMLElement*
 
@@ -72,7 +74,9 @@ Any options specified when instantiating a new HelloSign Embedded client instanc
 
   * `verifyDomain` *boolean*
 
-    Whether or not to skip domain verification. Useful for testing signature requests on developer domains like `localhost`. Only honored if the signature request was created with `test_mode=1`.
+    Whether or not to skip domain verification. Useful for testing signature requests on developer domains like `localhost`.
+
+    **Note:** Only honored if the signature request was created with `test_mode=1`.
 
     Default: `true`
 
