@@ -3,6 +3,7 @@
 Below you will find links to the API documentation, frequently asked questions, and other useful documentation.
 
 * [Home](./)
+* [[Quickstart]]
 * [[FAQs|FAQs]]
 * [[Changelog|Changelog]]
 * [[License|License]]
