@@ -107,7 +107,7 @@ Before you can sign a document using HelloSign Embedded, you first need a docume
     npm install hellosign-embedded
     ```
 
-    Alternatively, you can fetch the HelloSign Embedded library via [[CDN]].
+    Alternatively, you can fetch the HelloSign Embedded library via [[CDN|CDN Links]].
 
 2. Import the HelloSign Embedded library into your frontend app and instantiate a new HelloSign Embedded client with your API app's **Client ID**.
     
