@@ -72,7 +72,7 @@ Any options specified when instantiating a new HelloSign Embedded client instanc
 
   * `verifyDomain` *boolean*
 
-    Whether or not to skip domain verification. Only honored if the signature request was created with `test_mode=1`.
+    Whether or not to skip domain verification. Useful for testing signature requests on developer domains like `localhost`. Only honored if the signature request was created with `test_mode=1`.
 
     Default: `true`
 
