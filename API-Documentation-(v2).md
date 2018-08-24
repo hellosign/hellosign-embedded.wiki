@@ -1,4 +1,6 @@
-### Table of Contents
+# HelloSign Embedded v2 API Documentation
+
+###### Table of Contents
 * [Class: HelloSign](#class-hellosign)
   * [Methods](#methods)
     * [`open()`](#open)
