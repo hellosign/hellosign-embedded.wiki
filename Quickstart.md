@@ -1,3 +1,11 @@
+<br/>
+<br/>
+
+⚠️ **NOTE: This article is for an unreleased version of HelloSign Embedded. Please do not use it for reference** ⚠️ 
+
+<br/>
+<br/>
+
 # Sending Your First Signature Request
 
 ###### Table of Contents
