@@ -1,3 +1,11 @@
+<br/>
+<br/>
+
+⚠️ **NOTE: This article is for an unreleased version of HelloSign Embedded. Please do not use it for reference** ⚠️ 
+
+<br/>
+<br/>
+
 # Migrating from v1 to v2
 
 Initially released in early 2016, HelloSign Embedded is a major part of HelloSign's offering, with thousands of active users every day. However, over the years, the code had become difficult to maintain, and adding new features often resulted in regression or new bugs. It was then decided that we would rebuild HelloSign Embedded from the ground up using modern web standards and syntax, improved testing, improved documentation, and improved capability.
