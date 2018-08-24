@@ -105,7 +105,7 @@ Emits [`open`](#event-open).
 ###### Parameters
 
 * `url` *string* - The url to open with HelloSign Embedded.
-* `options` *Object* (optional) - See [Class: HelloSign options](#options)
+* `options` *Object* (optional) - See [Class: HelloSign options](#parameters)
 
 ###### Example
 
