@@ -13,7 +13,7 @@
 
 ## Methods
 
-HelloSign Embedded has the following public methods:
+A HelloSign Embedded `client` instance has the following public methods:
 
 <br/>
 
