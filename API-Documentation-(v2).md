@@ -16,7 +16,7 @@
 
 **`new HelloSign([options])`**
 
-Any options specified when instantiating a new client instance will be used by default when calling [`client.open()`](#open).
+Any options specified when instantiating a new client instance will be used as the config base when calling [`client.open()`](#open).
 
 ###### Static Properties
 
@@ -83,7 +83,10 @@ Any options specified when instantiating a new client instance will be used by d
 ###### Example
 
 ```js
-const client = new HelloSign()
+const client = new HelloSign({
+  clientId: 'Your client ID',
+  debug: true
+});
 ```
 
 <br/>
@@ -98,7 +101,7 @@ A HelloSign Embedded `client` instance has the following public methods:
 
 **`client.open(url[, options])`**
 
-Opens the HelloSign Embedded signature request window with the given URL. The provided URL can either be a signature `sign_url`, a signature request template `edit_url`, or a `claim_url`. See the [HelloSign API documentation](https://app.hellosign.com/api/documentation) for more information.
+Opens the HelloSign Embedded signature request window with the given URL. The provided URL can either be a signature `sign_url`, a signature request template `edit_url`, or a `claim_url`. See the [HelloSign API documentation](https://app.hellosign.com/api/documentation) for more information. Options specified here will be merged with options specified when the client was instantiated (if any). 
 
 Emits [`open`](#event-open).
 
