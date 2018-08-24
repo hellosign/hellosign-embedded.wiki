@@ -24,7 +24,12 @@ Create a new HelloSign Embedded client instance in order to embed a signature re
 
 * `HelloSign.classNames` *Object* - An enum of class names used by HelloSign Embedded. 
 * `HelloSign.events` *Object* - An enum of events emitted by a HelloSign Embedded client instance.
-* `HelloSign.locales` *Object* - An enum of locale codes supported by HelloSign. 
+* `HelloSign.locales` *Object* - An enum of locale codes supported by HelloSign.
+
+###### Instance Properties
+
+* `element` *HTMLElement* - The base element for HelloSign Embedded (if it is in the DOM).
+* `isOpen` *boolean* - Whether or not HelloSign Embedded is open.
 
 ###### Parameters
 
