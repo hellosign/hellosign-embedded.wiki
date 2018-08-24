@@ -171,7 +171,7 @@ Subscribes to an event. A list of events can be found [here](#events). Inherited
 ###### Example
 
 ```js
-client.on('sign', (evt, data) => {
+client.on('sign', (data) => {
   console.log('The signature request was signed!');
 });
 ```
@@ -195,7 +195,7 @@ Subscribes to an event only once. A list of events can be found [here](#events).
 ###### Example
 
 ```js
-client.once('sign', (evt, data) => {
+client.once('sign', (data) => {
   console.log('The signature request was signed!');
 });
 ```
@@ -218,7 +218,7 @@ Unsubscribes from an event. If `callback` is not provided, it unsubscribes you f
 ###### Example
 
 ```js
-const handleSign = (evt, data) => {
+const handleSign = (data) => {
   console.log('The signature request was signed!');
 };
 
@@ -266,7 +266,7 @@ Emitted when the user creates the signature request template. Embedded templatin
 ###### Example
 
 ```js
-client.on('createTemplate', (evt, data) => {
+client.on('createTemplate', (data) => {
   console.log(`The signature request template "${data.title}" was created!`);
 });
 ```
@@ -287,7 +287,7 @@ Emitted when the user declines the signature request (if `allow_decline=1`).
 ###### Example
 
 ```js
-client.on('decline', (evt, data) => {
+client.on('decline', (data) => {
   console.log(`The signature request was declined because "${data.reason}"`);
 });
 ```
@@ -308,7 +308,7 @@ Emitted when the HelloSign app encounters an error.
 ###### Example
 
 ```js
-client.on('error', (evt, data) => {
+client.on('error', (data) => {
   console.log('Something went wrong! Please try again.');
 
   client.close();
@@ -330,7 +330,7 @@ Emitted when the HelloSign app embedded in the iFrame has initialized.
 ###### Example
 
 ```js
-client.on('initialize', (evt, data) => {
+client.on('initialize', (data) => {
   console.log('The app has initialized');
 });
 ```
@@ -351,7 +351,7 @@ Emitted when the HelloSign Embedded window has opened.
 ###### Example
 
 ```js
-client.on('open', (evt, data) => {
+client.on('open', (data) => {
   console.log('The signature request was opened');
 });
 ```
@@ -374,7 +374,7 @@ Emitted when the user reassigns the signature request (if `allow_reassign=1`).
 ###### Example
 
 ```js
-client.on('reassign', (evt, data) => {
+client.on('reassign', (data) => {
   console.log(`The signature request was reassigned to ${data.email} because "${data.reason}"`);
 });
 ```
@@ -395,7 +395,7 @@ Emitted when the user sends the signature request. Embedded requesting only.
 ###### Example
 
 ```js
-client.on('send', (evt, data) => {
+client.on('send', (data) => {
   console.log('The signature request was sent!');
 });
 ```
@@ -415,7 +415,7 @@ Emitted when the user signs the signature request. Embedded signing only.
 ###### Example
 
 ```js
-client.on('sign', (evt, data) => {
+client.on('sign', (data) => {
   console.log('The signature request was signed!');
 });
 ```
