@@ -1,6 +1,6 @@
 # Migrating from v1 to v2
 
-Initially released in early 2016, HelloSign Embedded is a major part of HelloSign's offering, with thousands of HelloSign customers relying on it every day. However, over the years, the code had become difficult to maintain, and adding new features often resulted in regression or new bugs. It was then decided that we would rebuild HelloSign Embedded from the ground up using modern web standards and syntax, improved testing, improved documentation, and improved capability.
+Initially released in early 2016, HelloSign Embedded is a major part of HelloSign's offering, with thousands of active users every day. However, over the years, the code had become difficult to maintain, and adding new features often resulted in regression or new bugs. It was then decided that we would rebuild HelloSign Embedded from the ground up using modern web standards and syntax, improved testing, improved documentation, and improved capability.
 
 From a high level, there are a few notable differences between v1 and v2:
 
@@ -12,7 +12,7 @@ From a high level, there are a few notable differences between v1 and v2:
   <script type="text/javascript" src="https://s3.amazonaws.com/cdn.hellosign.com/public/js/hellosign-embedded.LATEST.min.js"></script>
   ```
 
-  It will no longer be updated. This is because updating `hellosign-embedded.LATEST.min.js` will introduce breaking changes to thousands of users because `LATEST` has no adequate versioning control system. Instead, we **highly recommend** you install our [`hellosign-embedded` package](https://npmjs.com/package/hellosign-embedded) from [npm](https://npmjs.com). If this is not an option for you, HelloSign is still available [[via CDN|CDN Links]], but we cannot guarantee uptime.
+  It will no longer be updated. This is because modifying `hellosign-embedded.LATEST.min.js` will introduce breaking changes to thousands of users because `LATEST` has no adequate versioning control system. Instead, we **highly recommend** you install our [`hellosign-embedded` package](https://npmjs.com/package/hellosign-embedded) from [npm](https://npmjs.com). If this is not an option for you, HelloSign is still available [[via CDN|CDN Links]], but we cannot guarantee uptime.
 
 * **`HelloSign` is now a class, not a singleton.**
 
