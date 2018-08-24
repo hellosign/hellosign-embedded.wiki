@@ -14,7 +14,7 @@
 
 * An API key. Visit the [API section](https://app.hellosign.com/home/myAccount#api) of your account settings and click **Reveal Key** to see yours.
 
-* A file to sign (`.pdf`, `.doc`, `.pages`, etc.).
+* A file to sign (`.pdf`, `.doc`, `.pages`, ...).
 
 
 ## Creating the signature request
@@ -64,7 +64,7 @@ Before you can sign a document using HelloSign Embedded, you first need a docume
         "signatures": [
           {
             "signature_id": "abcdef0123456789abcdef0123456789",
-            "signer_email_address": "alice@hellosign.com",
+            "signer_email_address": "alice@example.com",
             "signer_name": "Alice",
             [...]
           }
