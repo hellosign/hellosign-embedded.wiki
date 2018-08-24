@@ -14,7 +14,7 @@
 
 * An API key. Visit the [API section](https://app.hellosign.com/home/myAccount#api) of your account settings and click **Reveal Key** to see yours.
 
-* A file to sign (`.pdf`, `.doc`, `.word`, etc.).
+* A file to sign (`.pdf`, `.doc`, `.pages`, etc.).
 
 
 ## Creating the signature request
