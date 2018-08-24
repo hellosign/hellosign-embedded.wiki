@@ -134,4 +134,4 @@ Now that we have the embedded signing URL, we can pass it to HelloSign Embedded 
     });
     ```
 
-4. Congratulations! You just used HelloSign Embedded to open a signature request from without your own webapp!
+4. Congratulations! You just used HelloSign Embedded to embed and open a signature request from within your own webapp!
