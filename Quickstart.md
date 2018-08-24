@@ -14,7 +14,7 @@
 
 * An API key. Visit the [API section](https://app.hellosign.com/home/myAccount#api) of your account settings and click **Reveal Key** to see yours.
 
-* A file to sign (`.pdf`, `.doc`, `.pages`, ...).
+* A file to sign (`.pdf`, `.doc`, `.pages`, …).
 
 
 ## Creating the signature request
@@ -122,7 +122,10 @@ Before you can sign a document using HelloSign Embedded, you first need a docume
 3. With your **embedded signing URL** (`signUrl`) handy, call `client.open()` to display the HelloSign Embedded iFrame to the user.
 
     ```js
-    client.open(signUrl);
+    client.open(signUrl, {
+      debug: true,
+      verifyDomain: false
+    });
 
     client.on('sign', () => {
       alert('The document has been signed!');
