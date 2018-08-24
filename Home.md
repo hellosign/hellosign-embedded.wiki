@@ -12,10 +12,6 @@ Find something incorrect or missing? [Shoot us an email](mailto:api@hellosign.co
 
 API documentation for HelloSign Embedded v2 can be found [[here|API Documentation (v2)]].
 
-### FAQs
-
-A list of frequently asked questions can be found [[here|FAQs]].
-
 ### License
 
 The license for this project can be found [[here|License]].
