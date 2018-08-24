@@ -32,6 +32,8 @@
 const client = new HelloSign()
 ```
 
+<br/>
+
 ## Methods
 
 A HelloSign Embedded `client` instance has the following public methods:
