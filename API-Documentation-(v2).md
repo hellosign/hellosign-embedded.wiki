@@ -36,7 +36,7 @@ Any options specified when instantiating a new HelloSign Embedded client instanc
  
   * `clientId` *string*
 
-    The client ID for your API app. This must be specified either here or when instantiating the client.
+    The client ID for your API app. **Note:** This must be specified in at least one place: either here or in the `options` of `client.open()`.
 
   * `container` *HTMLElement*
 
