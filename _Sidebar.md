@@ -4,12 +4,12 @@ Below you will find links to the API documentation, frequently asked questions, 
 
 * [Home](./)
 * [[Quickstart]]
-* [[FAQs|FAQs]]
-* [[Changelog|Changelog]]
-* [[License|License]]
+* [[FAQs]]
+* [[Changelog]]
+* [[License]]
 
 <hr/>
 
-**Find something incorrect or missing?** [Shoot us an email](mailto:api@hellosign.com?subject=%5BHelloSign%20Embedded%5D%20Wiki%20Feedback) or [create an issue](https://github.com/hellofax/hellosign-embedded/issues/new?labels=wiki).
+**Find something incorrect or missing?** [Shoot us an email](mailto:apisupport@hellosign.com?subject=%5BHelloSign%20Embedded%5D%20Wiki%20Feedback) or [create an issue](https://github.com/hellofax/hellosign-embedded/issues/new?labels=wiki).
 
-**Having trouble?** [Let us know](mailto:api@hellosign.com?subject=%5BHelloSign%20Embedded%5D%20Help)!
+**Having trouble?** [Let us know](mailto:apisupport@hellosign.com?subject=%5BHelloSign%20Embedded%5D%20Help)!
