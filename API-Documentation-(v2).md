@@ -19,7 +19,7 @@ A HelloSign Embedded `client` instance has the following public methods:
 
 ### open()
 
-**`client.open(url[, opts])`**
+**`client.open(url[, options])`**
 
 Opens the HelloSign Embedded signature request window with the given URL. The provided URL can either be a signature `sign_url`, a signature request template `edit_url`, or a `claim_url`. See the [HelloSign API documentation](https://app.hellosign.com/api/documentation) for more information.
 
