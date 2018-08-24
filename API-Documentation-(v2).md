@@ -16,7 +16,7 @@
 
 **`new HelloSign([options])`**
 
-Any options specified when instantiating a new client instance will be used as the config base when calling [`client.open()`](#open).
+Any options specified when instantiating a new HelloSign Embedded client instance will be used as the config base when calling [`client.open()`](#open).
 
 ###### Static Properties
 
