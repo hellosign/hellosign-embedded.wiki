@@ -22,4 +22,4 @@ const client = new window.HelloSign({
 client.open(signUrl);
 ```
 
-**Note:** by using a 3rd-party CDN, there is no guarantee that the HelloSign Embedded library will always be available. Instead, we suggest you install our [npm package](https://npmjs.com/package/hellosign-embedded) or download and compile HelloSign Embedded from source on your own.
+**Note:** By using a 3rd-party CDN, there is no guarantee that the HelloSign Embedded library will always be available. Instead, we suggest you install our [npm package](https://npmjs.com/package/hellosign-embedded) or download and compile HelloSign Embedded from source on your own.
