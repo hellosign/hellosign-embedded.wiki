@@ -14,7 +14,7 @@
 
 * An API app. You can create one [here](https://app.hellosign.com/oauth/createAppForm).
 
-* An API key. Visit the [API section](https://app.hellosign.com/home/myAccount#api) of your account settings and click **Reveal Key** to see yours.
+* An API key. Visit the [API section](https://app.hellosign.com/home/myAccount#api) of your account settings and click **Reveal Key** to find yours.
 
 * A file to sign (`.pdf`, `.doc`, `.pages`, …).
 
