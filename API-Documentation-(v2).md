@@ -229,7 +229,7 @@ A HelloSign Embedded `client` instance emits the following events:
 
 ### Event: 'close'
 
-Emitted when the HelloSign Embedded window has closed. Usually this happens when the user presses the close button in the top right (if `allowCancel: true`), or if they press the **Close Window** button after sending, signing, declining, or reassigning the signature request. May also occur if the app fails to initialize within the given timeout (`timeout`) and is aborted.
+Emitted when the HelloSign Embedded window has closed. Usually this happens when the user presses the close button in the top right (if `allowCancel: true`), or if they press the **Close Window** button after sending, signing, declining, or reassigning the signature request. May also occur if the app fails to initialize within the given timeout (`timeout`) and is aborted. If the `close` event fires before `sign` (or `reassign` if applicable), then it can be gathered that the user canceled the signature request.
 
 ###### Example
 
