@@ -1,3 +1,11 @@
+<br/>
+<br/>
+
+⚠️ **NOTE: This article is for an unreleased version of HelloSign Embedded. Please do not use it for reference** ⚠️ 
+
+<br/>
+<br/>
+
 HelloSign Embedded is also available over a CDN.
 
 ```html
