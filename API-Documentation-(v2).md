@@ -1,15 +1,36 @@
 ### Table of Contents
-* [Methods](#methods)
-  * [`open()`](#open)
-  * [`close()`](#close)
-  * [`on()`](#on)
-  * [`once()`](#once)
-  * [`off()`](#off)
-* [Events](#events)
+* [Class: HelloSign](#class-hellosign)
+  * [Methods](#methods)
+    * [`open()`](#open)
+    * [`close()`](#close)
+    * [`on()`](#on)
+    * [`once()`](#once)
+    * [`off()`](#off)
+  * [Events](#events)
   
 ***
 
 <br/>
+
+# Class: HelloSign
+
+**`new HelloSign([options])`**
+
+###### Properties
+
+* `HelloSign.classNames` *Object* - An enum of class names used by HelloSign Embedded. 
+* `HelloSign.events` *Object* - An enum of events emitted by a HelloSign Embedded client instance.
+* `HelloSign.locales` *Object* - An enum of locale codes supported by HelloSign. 
+
+###### Parameters
+
+* `options` *Object* (optional)
+
+###### Example
+
+```js
+const client = new HelloSign()
+```
 
 ## Methods
 
