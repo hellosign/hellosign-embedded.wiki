@@ -1,6 +1,6 @@
 **Welcome!**
 
-Below you will find links to the API documentation, frequently asked questions, and other useful documentation.
+Below you will find links to the API documentation, frequently asked questions, and other useful tidbits.
 
 * [Home](./)
 * [[Quickstart]]
