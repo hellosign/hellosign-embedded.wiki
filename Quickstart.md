@@ -103,13 +103,13 @@ Before you can sign a document using HelloSign Embedded, you first need a docume
 
 ## Embedding your signature request
 
+Now that we have the embedded signing URL, we can pass it to HelloSign Embedded so that the signature request can be opened and signed from within our own application. The following steps assume that your frontend application is using a modern module bundler, like [Webpack](https://webpack.js.org/) or [Browserify](http://browserify.org/). Alternatively, you can fetch the HelloSign Embedded library via [[CDN|CDN Links]].
+
 1. Install the [HelloSign Embedded library](https://npmjs.com/package/hellosign-embedded) via [npm](https://npmjs.com/).
 
     ```
     npm install hellosign-embedded
     ```
-
-    Alternatively, you can fetch the HelloSign Embedded library via [[CDN|CDN Links]].
 
 2. Import the HelloSign Embedded library into your frontend app and instantiate a new HelloSign Embedded client with your API app's **Client ID**.
     
@@ -133,3 +133,5 @@ Before you can sign a document using HelloSign Embedded, you first need a docume
       alert('The document has been signed!');
     });
     ```
+
+4. Congratulations! You just used HelloSign Embedded to open a signature request from without your own webapp!
