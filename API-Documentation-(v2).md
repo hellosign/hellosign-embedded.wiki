@@ -16,7 +16,7 @@
 
 **`new HelloSign([options])`**
 
-###### Sraric Properties
+###### Static Properties
 
 * `HelloSign.classNames` *Object* - An enum of class names used by HelloSign Embedded. 
 * `HelloSign.events` *Object* - An enum of events emitted by a HelloSign Embedded client instance.
