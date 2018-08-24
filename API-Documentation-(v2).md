@@ -101,6 +101,8 @@ const client = new HelloSign({
 });
 ```
 
+[Back to top]
+
 <br/>
 
 ## Methods
