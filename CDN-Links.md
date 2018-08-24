@@ -1,4 +1,4 @@
-HelloSign is also available over a CDN.
+HelloSign Embedded is also available over a CDN.
 
 ```html
 <script crossorigin src="https://unpkg.com/hellosign-embedded@2/umd/embedded.development.js"></script>
