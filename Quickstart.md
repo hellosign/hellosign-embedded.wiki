@@ -73,7 +73,7 @@ Before you can sign a document using HelloSign Embedded, you first need a docume
     }
     ```
 
-3. The last step is to obtain the embedded signing URL (`signUrl`) using HelloSign's [`GET /embedded/sign_url/[:signature_id]`](https://app.hellosign.com/api/reference#get_embedded_sign_url) endpoint.
+3. The last step is to obtain the **embedded signing URL** (`signUrl`) using HelloSign's [`GET /embedded/sign_url/[:signature_id]`](https://app.hellosign.com/api/reference#get_embedded_sign_url) endpoint.
 
    In the response object of the previous API call, you should find a `signature_id` field within the first `signatures` object. You will need this ID for the next API call. **Note:** This is not the same as the `signature_request_id` which is the GUID for the entire signature request, not just a single signature.
 
@@ -90,13 +90,13 @@ Before you can sign a document using HelloSign Embedded, you first need a docume
     ```
     {
       "embedded": {
-        "sign_url": "https:\/\/app.hellosign.com\/editor\/embeddedSign?signature_id=abcdef0123456789abcdef0123456789&token=abcdef0123456789abcdef0123456789",
+        "sign_url": "https://app.hellosign.com/editor/embeddedSign?signature_id=abcdef0123456789abcdef0123456789&token=abcdef0123456789abcdef0123456789",
         "expires_at": 1535074721
       }
     } 
     ```
 
-5. Voila! We now have the embedded signing URL (`signUrl`). Hold on to this, because we will need it later.
+5. Voila! We now have the **embedded signing URL** (`signUrl`). Hold on to this, because we will need it later.
 
 
 ## Embedding your signature request
@@ -119,7 +119,7 @@ Before you can sign a document using HelloSign Embedded, you first need a docume
     });
     ```
 
-3. With your `signUrl` handy, call `client.open()` to display the HelloSign Embedded iFrame to the user.
+3. With your **embedded signing URL** (`signUrl`) handy, call `client.open()` to display the HelloSign Embedded iFrame to the user.
 
     ```js
     client.open(signUrl);
