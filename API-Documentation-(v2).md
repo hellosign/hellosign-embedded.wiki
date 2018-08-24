@@ -288,6 +288,27 @@ client.on('initialize', (evt, data) => {
 
 <br/>
 
+### Event: 'open'
+
+Emitted when the HelloSign Embedded window has opened.
+
+###### Data
+
+* `url` *string* - The original URL.
+* `iFrameUrl` *string* - The final URL that will be embedded into the iFrame.
+
+###### Example
+
+```js
+client.on('open', (evt, data) => {
+  console.log('The signature request was opened');
+});
+```
+
+[Back to top]
+
+<br/>
+
 ### Event: 'reassign'
 
 Emitted when the user reassigns the signature request (if `allow_reassign=1`).
