@@ -45,7 +45,7 @@ Before you can sign a document using HelloSign Embedded, you first need a docume
       -F 'test_mode=1'
     ```
 
-2. Send the API call. If all goes well, you should receive a response that looks something like this:
+2. Send the request. If all goes well, you should receive a response that looks something like this:
 
     ```
     {
@@ -53,25 +53,47 @@ Before you can sign a document using HelloSign Embedded, you first need a docume
         "signature_request_id": "abcdef0123456789abcdef0123456789abcdef01",
         "test_mode": true,
         "title": "My first signature request",
-        [...]
         "requester_email_address": "alice@example.com",
+        [...]
         "signatures": [
           {
             "signature_id": "abcdef0123456789abcdef0123456789",
-            "has_pin": false,
             "signer_email_address": "alice@hellosign.com",
             "signer_name": "Alice",
-            "order": null,
-            "status_code": "awaiting_signature",
-            "signed_at": null,
-            "last_viewed_at": null,
-            "last_reminded_at": null,
-            "error": null
+            [...]
           }
         ]
       }
     }
     ```
+
+3. The last step is to obtain the embedded signing URL (`signUrl`) using HelloSign's [`GET /embedded/sign_url/[:signature_id]`](https://app.hellosign.com/api/reference#get_embedded_sign_url) endpoint.
+
+   In the response object of the previous API call, you should find a `signature_id` field within the first `signatures` object. You will need this ID for the next API call. **Note:** This is not the same as the `signature_request_id` which is the GUID for the entire signature request, not just a single signature.
+
+   Copy the code below and, like before, be sure to replace some fields with your own information.
+
+
+   ```
+   curl 'https://api.hellosign.com/v3/embedded/sign_url/SIGNATURE ID' \
+     -u 'YOUR API KEY:'
+   ```
+
+4. Send the request. If all goes well, you should receive a response that looks something like this:
+
+    ```
+    {
+      "embedded": {
+        "sign_url": "https:\/\/app.hellosign.com\/editor\/embeddedSign?signature_id=abcdef0123456789abcdef0123456789&token=abcdef0123456789abcdef0123456789",
+        "expires_at": 1535074721
+      }
+    } 
+    ```
+
+5. Voila! We now have the embedded signing URL (`signUrl`). Hold on to this, because we will need it later.
+
+
+## Embedding your signature request
 
 1. Install the [HelloSign Embedded library](https://npmjs.com/package/hellosign-embedded) via [npm](https://npmjs.com/).
 
@@ -79,19 +101,24 @@ Before you can sign a document using HelloSign Embedded, you first need a docume
     npm install hellosign-embedded
     ```
 
-2. Import the HelloSign Embedded library into your frontend app and instantiate a new client instance with your API client ID.
+    Alternatively, you can fetch the HelloSign Embedded library via [[CDN]].
+
+2. Import the HelloSign Embedded library into your frontend app and instantiate a new HelloSign Embedded client with your API app's *Client ID*.
     
     ```js
     import HelloSign from 'hellosign-embedded';
 
     const client = new HelloSign({
-      clientId: 'Your API client ID'
+      clientId: 'Your client ID'
     });
     ```
 
-3. Display the HelloSign Embedded iFrame to the user.
-
+3. With your `signUrl` handle, display the HelloSign Embedded iFrame to the user.
 
     ```js
     client.open(signUrl);
+
+    client.on('sign', (evt, data) => {
+      console.log('The document has been signed!');
+    });
     ```
