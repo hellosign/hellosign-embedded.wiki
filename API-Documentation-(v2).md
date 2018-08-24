@@ -67,7 +67,7 @@ Create a new HelloSign Embedded client instance in order to embed a signature re
 
     The code for the language to use in the embedded request. Use `HelloSign.locales` to view an enumerable of supported locale codes.
 
-    Default: `"en_us"`
+    Default: `"en_US"`
 
   * `redirectTo` *string*
  
