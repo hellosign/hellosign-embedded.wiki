@@ -71,6 +71,7 @@ From a high level, there are a few notable differences between v1 and v2:
   * `healthCheckTimeoutMs` is now `timeout`
   * `whiteLabelingOptions` is now `whiteLabeling`
   * `request` is now `requestingEmail`
+  * `redirectUrl` is now `redirectTo`
 
 * **Static properties have moved**
 
