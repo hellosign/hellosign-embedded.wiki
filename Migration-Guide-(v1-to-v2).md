@@ -4,51 +4,75 @@ Initially released in early 2016, HelloSign Embedded is a major part of HelloSig
 
 From a high level, there are a few notable differences between v1 and v2:
 
-* `HelloSign` is now a class, not a singleton.
+* **The HelloSign CDN is now legacy.**
 
-    In v2, you must instantiate a new HelloSign Embedded client in order to call `open()`.
+  If you installed HelloSign Embedded via our CDN:
 
-    ```diff
-    - HelloSign.init('Your client id');
+  ```html
+  <script type="text/javascript" src="https://s3.amazonaws.com/cdn.hellosign.com/public/js/hellosign-embedded.LATEST.min.js"></script>
+  ```
 
-    + const client = new HelloSign({
-    +   clientId: 'Your client id'
-    + });
-    ```
+  It will no longer be updated. This is because updating `hellosign-embedded.LATEST.min.js` will introduce breaking changes to thousands of users because `LATEST` has no adequate versioning control system. Instead, we **highly recommend** you install our [`hellosign-embedded` package](https://npmjs.com/package/hellosign-embedded) from [npm](https://npmjs.com). If this is not an option for you, HelloSign is still available [[via CDN|CDN Links]], but we cannot guarantee uptime.
 
-* The `messageListener` option has been removed, and instead the `client` instance emits a number of events. See [[API Documentation|API Documentation (v2)]] for more information.
+* **`HelloSign` is now a class, not a singleton.**
 
-    ```diff
-    - HelloSign.open({
-    -   // ...
-    -   messageListener(evt) {
-    -     if (evt.data === 'signed') {
-    -       console.log('The signature request was signed!');
-    -     }
-    -   }
-    - });
+  In v2, you must instantiate a new HelloSign Embedded client in order to call `open()`.
 
-    + client.open(url);
-    +
-    + client.on('sign', (evt, data) => {
-    +   console.log('The signature request was signed!');
-    + });
-    ```
+  ```diff
+  - HelloSign.init('Your client id');
 
+  + const client = new HelloSign({
+  +   clientId: 'Your client id'
+  + });
+  ```
 
+* **The `messageListener` option has been removed.**
 
-Here is what you need to know when migrating from HelloSign Embedded v1 to v2:
+  Instead the `client` instance emits a number of events. See [[API Documentation|API Documentation (v2)]] for more information.
 
-1. Initialization
+  ```diff
+  - HelloSign.open({
+  -   // ...
+  -   messageListener(evtData) {
+  -     if (eventData.event == HelloSign.EVENT_SIGNED) {
+  -       console.log('The signature request was signed!');
+  -     }
+  -   }
+  - });
 
-    **v1**
-    ```js
-    HelloSign.init('Your client id');
-    ```
+  + client.on(HelloSign.events.SIGN, (evt, data) => {
+  +   console.log('The signature request was signed!');
+  + });
+  ```
 
-    **v2**
-    ```js
-    const client = new HelloSign({
-      clientId: 'Your client id'
-    });
-    ```
+* **The `uxVersion` option has been removed.**
+
+  It was a hack needed to support multiple versions of HelloSign Embedded. It is now deprecated.
+
+* **The `open()` method now takes two arguments.**
+
+  The `url` used to be defined in the `options` object, however being that it's a required property it has been made into its own parameter. The second parameter for `open()` is now where the `options` object lives.
+
+  ```diff
+  - HelloSign.open({
+  -   url,
+  -   debug: true
+  - });
+
+  + client.open(url, {
+  +   debug: true
+  + });
+  ```
+
+* **A few options have been renamed.**
+
+  * `skipDomainVerification` is now `verifyDomain`
+  * `userCulture` is now `locale`
+  * `healthCheckTimeoutMs` is now `timeout`
+  * `whiteLabelingOptions` is now `whiteLabeling`
+  * `request` is now `requestingEmail`
+
+* **Static properties have moved**
+
+  * An enum of language codes can now be found at `HelloSign.cultures`.
+  * An enum of events can now be found at `HelloSign.events`.
