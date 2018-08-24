@@ -13,6 +13,10 @@
 
 ## Methods
 
+HelloSign Embedded has the following public methods:
+
+<br/>
+
 ### open()
 
 **`client.open(url[, opts])`**
