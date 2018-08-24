@@ -8,6 +8,10 @@ Find something incorrect or missing? [Shoot us an email](mailto:api@hellosign.co
 
 <hr/>
 
+### API Documentation
+
+API documentation for HelloSign Embedded v2 can be found [[here|API Documentation (v2)]].
+
 ### FAQs
 
 A list of frequently asked questions can be found [[here|FAQs]].
