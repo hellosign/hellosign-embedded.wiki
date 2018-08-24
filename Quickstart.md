@@ -1,5 +1,11 @@
 # Sending Your First Signature Request
 
+* [Prerequisites](#prerequisites)
+* [Creating the signature request](#creating-the-signature-request)
+* [Embedding your signature request](#embedding-your-signature-request)
+
+***
+
 ## Prerequisites
 
 * A [HelloSign.com](https://hellosign.com) account (they're free!).
@@ -103,7 +109,7 @@ Before you can sign a document using HelloSign Embedded, you first need a docume
 
     Alternatively, you can fetch the HelloSign Embedded library via [[CDN]].
 
-2. Import the HelloSign Embedded library into your frontend app and instantiate a new HelloSign Embedded client with your API app's *Client ID*.
+2. Import the HelloSign Embedded library into your frontend app and instantiate a new HelloSign Embedded client with your API app's **Client ID**.
     
     ```js
     import HelloSign from 'hellosign-embedded';
@@ -113,12 +119,12 @@ Before you can sign a document using HelloSign Embedded, you first need a docume
     });
     ```
 
-3. With your `signUrl` handle, display the HelloSign Embedded iFrame to the user.
+3. With your `signUrl` handy, call `client.open()` to display the HelloSign Embedded iFrame to the user.
 
     ```js
     client.open(signUrl);
 
-    client.on('sign', (evt, data) => {
-      console.log('The document has been signed!');
+    client.on('sign', () => {
+      alert('The document has been signed!');
     });
     ```
