@@ -66,6 +66,12 @@ Emits [`open`](#event-open).
  
     A URL pointing to where to redirect to after the embedded signature request has been completed by the user.
 
+  * `timeout` *number*
+
+    How long (in milliseconds) to wait for the HelloSign app to initialize before aborting.
+
+    Default: `15000`
+
   * `verifyDomain` *boolean*
 
     Whether or not to skip domain verification. Only honored if the signature request was created with `test_mode=1`.
