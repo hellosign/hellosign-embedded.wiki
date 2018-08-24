@@ -16,7 +16,9 @@
 
 **`new HelloSign([options])`**
 
-Any options specified when instantiating a new HelloSign Embedded client instance will be used as the config base when calling [`client.open()`](#open).
+Create a new HelloSign Embedded client instance in order to embed a signature request into your webapp. In most cases, only one instance of HelloSign should exist per application. Any options specified when instantiating a new HelloSign Embedded client instance will be used as the config base when calling [`client.open()`](#open).
+
+**Note:** It should not be necessary to create a new client instance every time you want to call `client.open()`. 
 
 ###### Static Properties
 
