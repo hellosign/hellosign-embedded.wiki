@@ -40,8 +40,8 @@ From a high level, there are a few notable differences between v1 and v2:
   -   }
   - });
 
-  + client.on(HelloSign.events.SIGN, (evt, data) => {
-  +   console.log('The signature request was signed!');
+  + client.on(HelloSign.events.SIGN, () => {
+  +   console.log('The signature request was signed!');   
   + });
   ```
 
