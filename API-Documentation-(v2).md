@@ -85,7 +85,8 @@ Any options specified when instantiating a new HelloSign Embedded client instanc
 ```js
 const client = new HelloSign({
   clientId: 'Your client ID',
-  debug: true
+  debug: true,
+  locale: HelloSign.locales.ZH_CN
 });
 ```
 
@@ -114,7 +115,7 @@ Emits [`open`](#event-open).
 
 ```js
 client.open(signUrl, {
-  allowCancel: true,
+  allowCancel: false,
   debug: true,
   locale: HelloSign.locales.ZH_CN
 });
