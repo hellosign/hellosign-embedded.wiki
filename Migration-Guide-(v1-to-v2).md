@@ -74,7 +74,6 @@ From a high level, there are a few notable differences between v1 and v2:
 
 * **A few options have been renamed.**
 
-  * `skipDomainVerification` is now `verifyDomain`
   * `userCulture` is now `locale`
   * `healthCheckTimeoutMs` is now `timeout`
   * `whiteLabelingOptions` is now `whiteLabeling`
