@@ -81,19 +81,19 @@ Create a new HelloSign Embedded client instance in order to embed a signature re
  
     A URL pointing to where to redirect to after the embedded signature request has been completed by the user.
 
+  * `skipDomainVerification` *boolean*
+
+    Whether or not to skip domain verification. Useful for testing signature requests on developer domains that don't match the API app's domain (like `localhost`).
+
+    **Note:** Only honored if the signature request was created with `test_mode=1`.
+
+    Default: `false`
+
   * `timeout` *number*
 
     How long (in milliseconds) to wait for the HelloSign app to initialize before aborting.
 
     Default: `15000`
-
-  * `verifyDomain` *boolean*
-
-    Whether or not to skip domain verification. Useful for testing signature requests on developer domains like `localhost`.
-
-    **Note:** Only honored if the signature request was created with `test_mode=1`.
-
-    Default: `true`
 
   * `whiteLabeling` *Object*
 
