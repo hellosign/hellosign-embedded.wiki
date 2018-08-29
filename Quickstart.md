@@ -134,7 +134,7 @@ Now that we have the embedded signing URL, we can pass it to HelloSign Embedded 
     ```js
     client.open(signUrl, {
       debug: true,
-      verifyDomain: false
+      skipDomainVerification: true
     });
 
     client.on('sign', () => {
