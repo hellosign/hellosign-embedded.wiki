@@ -142,4 +142,6 @@ Now that we have the embedded signing URL, we can pass it to HelloSign Embedded 
     });
     ```
 
+    We are using `debug: true` and `skipDomainVerification: true` here because they are useful when sending test signature requests to experiment with the API. Your account will not be charged for sending requests with `test_mode=1`, however they are not legally binding.
+
 4. Congratulations! You just used HelloSign Embedded to embed and open a signature request from within your own webapp!
