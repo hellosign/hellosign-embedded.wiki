@@ -130,7 +130,9 @@ Emits [`open`](#event-open).
 ###### Parameters
 
 * `url` *string* - The url to open with HelloSign Embedded.
-* `options` *Object* (optional) - See [Class: HelloSign options](#parameters). **Note:** If `options.clientId` was not specified when the HelloSign Embedded client was instantiated, it must be defined here.
+* `options` *Object* (optional) - See [Class: HelloSign options](#parameters).
+
+  **Note:** If `options.clientId` was not specified when the HelloSign Embedded client was instantiated, it must be defined here.
 
 ###### Example
 
