@@ -84,3 +84,33 @@ From a high level, there are a few notable differences between v1 and v2:
 
   * An enum of language codes can now be found at `HelloSign.cultures`.
   * An enum of events can now be found at `HelloSign.events`.
+
+## TL;DR
+
+The gist of it is:
+
+```diff
+- HelloSign.init(clientId);
+-
+- HelloSign.open({
+-   url,
+-   debug: true,
+-   skipDomainVerification: true,
+-   messageListener(evtData) {
+-     if (eventData.event == HelloSign.EVENT_SIGNED) {
+-       console.log('The signature request was signed!');
+-     }
+-   }
+- });
+
++ const client = new HelloSign({ clientId });
++
++ client.open(url, {
++   debug: true,
++   skipDomainVerification: true
++ });
++
++ client.on(HelloSign.events.SIGN, () => {
++   console.log('The signature request was signed!');   
++ });
+```
