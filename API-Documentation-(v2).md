@@ -93,7 +93,7 @@ Create a new HelloSign Embedded client instance in order to embed a signature re
 
     How long (in milliseconds) to wait for the HelloSign app to initialize before aborting.
 
-    Default: `15000`
+    Default: `30000` (30 seconds)
 
   * `whiteLabeling` *Object*
 
