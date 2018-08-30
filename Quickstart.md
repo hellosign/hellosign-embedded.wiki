@@ -11,8 +11,8 @@
 ###### Table of Contents
 
 * [Prerequisites](#prerequisites)
-* [Creating the signature request](#creating-the-signature-request)
-* [Embedding your signature request](#embedding-your-signature-request)
+* [Creating the Signature Request](#creating-the-signature-request)
+* [Embedding the Signature Request](#embedding-the-signature-request)
 
 ***
 
@@ -27,7 +27,7 @@
 * A file to sign (`.pdf`, `.doc`, `.pages`, …).
 
 
-## Creating the signature request
+## Creating the Signature Request
 
 Before you can sign a document using HelloSign Embedded, you first need a document to sign. Let's create a new signature request with your API Client using the HelloSign API (v3).
 
@@ -116,7 +116,7 @@ Before you can sign a document using HelloSign Embedded, you first need a docume
 5. Voila! We now have the **embedded signing URL** (`signUrl`). Hold on to this, because we will need it later.
 
 
-## Embedding your signature request
+## Embedding the Signature Request
 
 Now that we have the embedded signing URL, we can pass it to HelloSign Embedded so that the signature request can be opened and signed from within our own application. The following steps assume that your frontend application is using a modern module bundler, like [Webpack](https://webpack.js.org/) or [Browserify](http://browserify.org/). Alternatively, you can fetch the HelloSign Embedded library via [[CDN|CDN Links]].
 
@@ -149,6 +149,6 @@ Now that we have the embedded signing URL, we can pass it to HelloSign Embedded 
     });
     ```
 
-    We are using `debug: true` and `skipDomainVerification: true` here because they are useful when debugging test signature requests and experimenting with the API. Your account will not be charged for sending requests created via the API with `test_mode=1` (like we did in Step 1), however they are not legally binding.
+    We are using `debug: true` and `skipDomainVerification: true` here because they are useful when debugging test signature requests and experimenting with the API. Your account will not be charged for sending requests created via the API with `test_mode=1` (like we did in Step 1 of [Creating the Signature Request](#creating-the-signature-request)), however they are not legally binding.
 
 4. Congratulations! You just used HelloSign Embedded to embed and open a signature request from within your own webapp!
