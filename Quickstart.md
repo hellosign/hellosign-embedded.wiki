@@ -85,15 +85,22 @@ Before you can sign a document using HelloSign Embedded, you first need a docume
 
 3. The last step is to obtain the **embedded signing URL** (`signUrl`) using HelloSign's [`GET /embedded/sign_url/[:signature_id]`](https://app.hellosign.com/api/reference#get_embedded_sign_url) endpoint.
 
-   In the response object of the previous API call, you should find a `signature_id` field within the first `signatures` object. You will need this ID for the next API call. **Note:** This is not the same as the `signature_request_id` which is the GUID for the entire signature request, not just a single signature.
+    In the response object of the previous API call, you should find a `signature_id` field within the first `signatures` object. You will need this ID for the next API call. **Note:** This is not the same as the `signature_request_id` which is the GUID for the entire signature request, not just a single signature.
 
-   Copy the code below and, like before, be sure to replace some fields with your own information.
+    Copy the code below and, like before, be sure to replace some fields with your own information.
 
 
-   ```
-   curl 'https://api.hellosign.com/v3/embedded/sign_url/SIGNATURE ID' \
-     -u 'YOUR API KEY:'
-   ```
+    ```
+    curl 'https://api.hellosign.com/v3/embedded/sign_url/SIGNATURE ID' \
+      -u 'YOUR API KEY:'
+    ```
+
+    It should look something like this:
+
+    ```
+    curl 'https://api.hellosign.com/v3/embedded/sign_url/abcdef0123456789abcdef0123456789' \
+      -u 'abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789:'
+    ```
 
 4. Send the request. If all goes well, you should receive a response that looks something like this:
 
