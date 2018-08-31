@@ -142,13 +142,13 @@ Emits [`open`](#event-open).
 
     The client ID for your API app.
 
-    **Note:** If `options.clientId` was not specified when the HelloSign Embedded client was instantiated, it **must** be defined here.
+    **Note:** If `clientId` was not specified when the HelloSign Embedded client was instantiated, it **must** be defined here.
 
   * `requestingEmail` *string*
  
     The email of the account issuing the signature request.
 
-    **Note:** This option is only necessary for *Me and Others* type signature requests. If `options.requestingEmail` is required and was not specified when the HelloSign Embedded client was instantiated, it **must** be defined here.
+    **Note:** This option is only necessary for *Me and Others* type signature requests. If `requestingEmail` is required and was not specified when the HelloSign Embedded client was instantiated, it **must** be defined here.
 
   For additional options, see [Class: HelloSign options](#parameters).
 
