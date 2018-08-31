@@ -150,7 +150,7 @@ Emits [`open`](#event-open).
 
     **Note:** This option is required for *Me and Others* type signature requests. If `options.requestingEmail` is required and was not specified when the HelloSign Embedded client was instantiated, it **must** be defined here.
 
-  For more options, see [Class: HelloSign options](#parameters).
+  For additional options, see [Class: HelloSign options](#parameters).
 
 ###### Example
 
