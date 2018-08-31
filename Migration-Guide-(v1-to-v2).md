@@ -98,6 +98,7 @@ From a high level, there are a few notable differences between v1 and v2:
   * `whiteLabelingOptions` is now `whiteLabeling`
   * `requester` is now `requestingEmail`
   * `redirectUrl` is now `redirectTo`
+  * `skipDomainVerification` is now `verifyDomain`
 
 * **Static properties have moved**
 
@@ -108,28 +109,32 @@ From a high level, there are a few notable differences between v1 and v2:
 
 The gist of it is:
 
-```diff
-- HelloSign.init(clientId);
--
-- HelloSign.open({
--   url,
--   debug: true,
--   skipDomainVerification: true,
--   messageListener(evtData) {
--     if (eventData.event == HelloSign.EVENT_SIGNED) {
--       console.log('The signature request was signed!');
--     }
--   }
-- });
+###### Embedded v1 (old)
+```js
+HelloSign.init(clientId);
 
-+ const client = new HelloSign({ clientId });
-+
-+ client.open(url, {
-+   debug: true,
-+   skipDomainVerification: true
-+ });
-+
-+ client.on(HelloSign.events.SIGN, () => {
-+   console.log('The signature request was signed!');   
-+ });
+HelloSign.open({
+  url,
+  debug: true,
+  skipDomainVerification: true,
+  messageListener(evtData) {
+    if (eventData.event == HelloSign.EVENT_SIGNED) {
+      console.log('The signature request was signed!');
+    }
+  }
+});
+```
+
+###### Embedded v2 (new)
+```js
+const client = new HelloSign({ clientId });
+
+client.open(url, {
+  debug: true,
+  verifyDomain: false
+});
+
+client.on(HelloSign.events.SIGN, () => {
+  console.log('The signature request was signed!');   
+});
 ```
