@@ -87,19 +87,19 @@ Create a new HelloSign Embedded client instance in order to embed a signature re
 
     **Note:** This option is only necessary for *Me and Others* type signature requests. If it is required, either specify it here or in the `options` of [`client.open()`](#open).
 
-  * `skipDomainVerification` *boolean*
-
-    Whether or not to skip domain verification. Useful for testing signature requests on developer domains that don't match the API app's domain (like `localhost`).
-
-    **Note:** Only honored if the signature request was created with `test_mode=1`.
-
-    Default: `false`
-
   * `timeout` *number*
 
     How long (in milliseconds) to wait for the HelloSign app to initialize before aborting.
 
     Default: `30000` (30 seconds)
+
+  * `verifyDomain` *boolean*
+
+    Whether or not to skip domain verification. Useful for testing signature requests on developer domains that don't match the API app's domain (like `localhost`).
+
+    **Note:** Only honored if the signature request was created with `test_mode=1`.
+
+    Default: `true`
 
   * `whiteLabeling` *Object*
 
