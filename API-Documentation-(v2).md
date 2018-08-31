@@ -85,7 +85,7 @@ Create a new HelloSign Embedded client instance in order to embed a signature re
  
     The email of the account issuing the signature request.
 
-    **Note:** This option is required only for *Me and Others* signature requests.
+    **Note:** This option is required for *Me and Others* signature requests.
 
   * `skipDomainVerification` *boolean*
 
