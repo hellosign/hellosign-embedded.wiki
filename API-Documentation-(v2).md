@@ -83,7 +83,7 @@ Create a new HelloSign Embedded client instance in order to embed a signature re
 
   * `requestingEmail` *string*
  
-    The email of the individual issuing the signature request.
+    The email of the account issuing the signature request.
 
     **Note:** This option is required only for *Me and Others* signature requests.
 
