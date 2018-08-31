@@ -34,6 +34,21 @@ From a high level, there are a few notable differences between v1 and v2:
   + });
   ```
 
+* **The `url` option has been moved.**
+
+  The `url` option was always required, so it didn't make sense to have it as an option. Now, pass the `url` into `open()` as its first argument.
+
+  ```diff
+  - HelloSign.open({
+  -   url,
+  -   // ...
+  - });
+
+  + client.open(url, {
+  +   // ...
+  + });
+  ```
+
 * **The `messageListener` option has been removed.**
 
   Instead the `client` instance emits a number of events. See [[API Documentation|API Documentation (v2)]] for more information.
@@ -57,6 +72,10 @@ From a high level, there are a few notable differences between v1 and v2:
 
   It was a hack needed to support multiple versions of HelloSign Embedded. It is now deprecated.
 
+* **The `height` option has been removed.**
+
+  The HelloSign Embedded iFrame now defaults to 100% height. To change it's height, just change the height of it container.
+
 * **The `open()` method now takes two arguments.**
 
   The `url` used to be defined in the `options` object, however being that it's a required property it has been made into its own parameter. The second parameter for `open()` is now where the `options` object lives.
@@ -77,7 +96,7 @@ From a high level, there are a few notable differences between v1 and v2:
   * `userCulture` is now `locale`
   * `healthCheckTimeoutMs` is now `timeout`
   * `whiteLabelingOptions` is now `whiteLabeling`
-  * `request` is now `requestingEmail`
+  * `requester` is now `requestingEmail`
   * `redirectUrl` is now `redirectTo`
 
 * **Static properties have moved**
