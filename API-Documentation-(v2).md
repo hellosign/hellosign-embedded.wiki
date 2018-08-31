@@ -53,7 +53,7 @@ Create a new HelloSign Embedded client instance in order to embed a signature re
 
     The client ID for your API app.
 
-    **Note:** This must be specified in at least one place: either here or in the `options` of `client.open()`.
+    **Note:** This must be specified in at least one place: either here or in the `options` of [`client.open()`](#open).
 
   * `container` *HTMLElement*
 
@@ -85,7 +85,7 @@ Create a new HelloSign Embedded client instance in order to embed a signature re
  
     The email of the account issuing the signature request.
 
-    **Note:** This option is required for *Me and Others* signature requests.
+    **Note:** This option is required for *Me and Others* signature requests. Either specify it here or in the `options` of [`client.open()`](#open).
 
   * `skipDomainVerification` *boolean*
 
