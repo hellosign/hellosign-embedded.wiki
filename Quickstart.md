@@ -141,7 +141,7 @@ Now that we have the embedded signing URL, we can pass it to HelloSign Embedded 
     ```js
     client.open(signUrl, {
       debug: true,
-      skipDomainVerification: true
+      verifyDomain: false
     });
 
     client.on('sign', () => {
@@ -149,6 +149,6 @@ Now that we have the embedded signing URL, we can pass it to HelloSign Embedded 
     });
     ```
 
-    We are using `debug: true` and `skipDomainVerification: true` here because they are useful when debugging test signature requests and experimenting with the API. Your account will not be charged for sending requests created via the API with `test_mode=1` (like we did in Step 1 of [Creating the Signature Request](#creating-the-signature-request)), however they are not legally binding.
+    We are using `debug: true` and `verifyDomain: false` here because they are useful when debugging test signature requests and experimenting with the API. Your account will not be charged for sending requests created via the API with `test_mode=1` (like we did in Step 1 of [Creating the Signature Request](#creating-the-signature-request)), however they are not legally binding.
 
 4. Congratulations! You just used HelloSign Embedded to embed and open a signature request from within your own webapp!
