@@ -85,7 +85,7 @@ Create a new HelloSign Embedded client instance in order to embed a signature re
  
     The email of the account issuing the signature request.
 
-    **Note:** This option is required for *Me and Others* type signature requests. If it is required, either specify it here or in the `options` of [`client.open()`](#open).
+    **Note:** This option is only necessary for *Me and Others* type signature requests. If it is required, either specify it here or in the `options` of [`client.open()`](#open).
 
   * `skipDomainVerification` *boolean*
 
@@ -148,7 +148,7 @@ Emits [`open`](#event-open).
  
     The email of the account issuing the signature request.
 
-    **Note:** This option is required for *Me and Others* type signature requests. If `options.requestingEmail` is required and was not specified when the HelloSign Embedded client was instantiated, it **must** be defined here.
+    **Note:** This option is only necessary for *Me and Others* type signature requests. If `options.requestingEmail` is required and was not specified when the HelloSign Embedded client was instantiated, it **must** be defined here.
 
   For additional options, see [Class: HelloSign options](#parameters).
 
