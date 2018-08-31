@@ -98,7 +98,6 @@ From a high level, there are a few notable differences between v1 and v2:
   * `whiteLabelingOptions` is now `whiteLabeling`
   * `requester` is now `requestingEmail`
   * `redirectUrl` is now `redirectTo`
-  * `skipDomainVerification` is now `verifyDomain`
 
 * **Static properties have moved**
 
@@ -131,7 +130,7 @@ const client = new HelloSign({ clientId });
 
 client.open(url, {
   debug: true,
-  verifyDomain: false
+  skipDomainVerification: true
 });
 
 client.on(HelloSign.events.SIGN, () => {
