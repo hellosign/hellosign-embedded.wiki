@@ -188,13 +188,7 @@ client.close();
 
 **`client.on(event, callback[, context])`**
 
-Subscribes to an event. A list of events can be found [here](#events). Inherited from [`tiny-emitter`](https://www.npmjs.com/package/tiny-emitter).
-
-###### Parameters
-
-* `event` *string* - The name of the event to subscribe to.
-* `callback` *Function* - The function to call when event is emitted.
-* `context` *Object* (optional) - The context to bind the event callback to.
+Inherited from [`tiny-emitter`](https://www.npmjs.com/package/tiny-emitter).
 
 ###### Example
 
@@ -212,13 +206,7 @@ client.on('sign', (data) => {
 
 **`client.once(event, callback[, context])`**
 
-Subscribes to an event only once. A list of events can be found [here](#events). Inherited from [`tiny-emitter`](https://www.npmjs.com/package/tiny-emitter).
-
-###### Parameters
-
-* `event` *string* - The name of the event to subscribe to.
-* `callback` *Function* - The function to call when event is emitted.
-* `context` *Object* (optional) - The context to bind the event callback to.
+Inherited from [`tiny-emitter`](https://www.npmjs.com/package/tiny-emitter).
 
 ###### Example
 
@@ -236,12 +224,7 @@ client.once('sign', (data) => {
 
 **`client.off(event[, callback])`**
 
-Unsubscribes from an event. If `callback` is not provided, it unsubscribes you from all events. A list of events can be found [here](#events). Inherited from [`tiny-emitter`](https://www.npmjs.com/package/tiny-emitter).
-
-###### Parameters
-
-* `event` *string* - The name of the event to unsubscribe from.
-* `callback` *Function* - The function used when binding to the event.
+Inherited from [`tiny-emitter`](https://www.npmjs.com/package/tiny-emitter).
 
 ###### Example
 
