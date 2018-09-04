@@ -282,7 +282,9 @@ client.on('close', (evt) => {
 
 ### Event: 'createTemplate'
 
-Emitted when the user creates the signature request template. Embedded templating only.
+Emitted when the user creates the signature request template.
+
+**Note:** Embedded templating only.
 
 ###### Data
 
@@ -306,6 +308,8 @@ client.on('createTemplate', (data) => {
 ### Event: 'decline'
 
 Emitted when the user declines the signature request (if `allow_decline=1`).
+
+**Note:** Embedded signing only.
 
 ###### Data
 
@@ -351,6 +355,8 @@ client.on('error', (data) => {
 
 Emitted when the HelloSign app embedded in the iFrame has initialized.
 
+**Note:** Embedded signing only.
+
 ###### Data
 
 * `signatureId` *string* - The signature ID.
@@ -392,6 +398,8 @@ client.on('open', (data) => {
 
 Emitted when the user reassigns the signature request (if `allow_reassign=1`).
 
+**Note:** Embedded signing only.
+
 ###### Data
 
 * `signatureId` *string* - The signature ID.
@@ -413,7 +421,9 @@ client.on('reassign', (data) => {
 
 ### Event: 'send'
 
-Emitted when the user sends the signature request. Embedded requesting only.
+Emitted when the user sends the signature request.
+
+**Note:** Embedded requesting only.
 
 ###### Data
 
@@ -434,7 +444,9 @@ client.on('send', (data) => {
 
 ### Event: 'sign'
 
-Emitted when the user signs the signature request. Embedded signing only. 
+Emitted when the user signs the signature request.
+
+**Note:** Embedded signing only.
 
 ###### Data
 
