@@ -33,6 +33,7 @@ Create a new HelloSign Embedded client instance in order to embed a signature re
 * `HelloSign.classNames` *Object* - An enum of class names used by HelloSign Embedded. 
 * `HelloSign.events` *Object* - An enum of events emitted by a HelloSign Embedded client instance.
 * `HelloSign.locales` *Object* - An enum of locale codes supported by HelloSign.
+* `HelloSign.messages` *Object* - An enum of window event message types sent by the HelloSign app.
 
 ###### Instance Properties
 
@@ -349,6 +350,29 @@ Emitted when the HelloSign app embedded in the iFrame has initialized.
 ```js
 client.on('initialize', (data) => {
   console.log('The app has initialized');
+});
+```
+
+[Back to top]
+
+<br/>
+
+### Event: 'message'
+
+Emitted when HelloSign Embedded has received a [cross-origin window message](https://developer.mozilla.org/en-US/docs/Web/API/MessageEvent) from the HelloSign app.
+
+###### Data
+
+* `type` *string* - The window event message type. See [`HelloSign.messages`](#static-properties).
+* `payload` *Object* - Data relevant to the window message event, if applicable. Not all window message events will contain a payload.
+
+###### Example
+
+```js
+client.on('message', (data) => {
+  if (data.type === HelloSign.messages.USER_SIGN_REQUEST) {
+    console.log('The signature request was signed');
+  }
 });
 ```
 
