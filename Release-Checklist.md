@@ -10,6 +10,8 @@
 
 2. **Managing the Release**
 
+    * Update the [[Changelog]].
+
     * Verify the release was successful.
 
       * [Npm](https://npmjs.org/package/hellosign-embedded)
