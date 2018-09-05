@@ -20,7 +20,7 @@ HelloSign Embedded is also available over HelloSign's CDN.
   </script>
   ```
 
-  The version above is only meant for development, and are not suitable for production. A minified and optimized production version of HelloSign Embedded is available at:
+  The version above is only meant for development, and is not suitable for production. A minified and optimized production version of HelloSign Embedded is available at:
 
 * ###### Production (Minified)
 
