@@ -34,6 +34,7 @@ Create a new HelloSign Embedded client instance in order to embed a signature re
 * `HelloSign.events` *Object* - An enum of events emitted by a HelloSign Embedded client instance.
 * `HelloSign.locales` *Object* - An enum of locale codes supported by HelloSign.
 * `HelloSign.messages` *Object* - An enum of window event message types sent by the HelloSign app.
+* `HelloSign.version` *string* - The current version of HelloSign Embedded.
 
 ###### Instance Properties
 
