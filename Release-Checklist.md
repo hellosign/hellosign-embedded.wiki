@@ -1,35 +1,53 @@
 # Release Checklist
 
-1. **Creating the Release**
+## Creating the Release
 
-    * Create a new release branch off of `develop` (example: `release/1.2.3`).
+* Cut a release branch.
 
-    * Create a pull request from your release branch against `master`.
+  * Branch off of `develop` (example: `release/1.2.3`).
 
-    * Create a pull request from `master` against `develop`.
+    ```bash
+    git checkout -b release/1.2.3 develop
+    ```
 
-2. **Managing the Release**
+  * Update the package version and tag it. `npm version` will do this for you
 
-    * Update the [[Changelog]].
+    ```bash
+    npm version 1.2.3 -s
+    ```
 
-    * Verify the release was successful.
+  * Push to origin
 
-      * [Npm](https://npmjs.org/package/hellosign-embedded)
-      * CDN
-        * http://s3.amazonaws.com/cdn.hellosign.com/public/js/hellosign-embedded/1.2.3/embedded.development.js
-        * http://s3.amazonaws.com/cdn.hellosign.com/public/js/hellosign-embedded/1.2.3/embedded.production.min.js
+    ```bash
+    git push origin release/1.2.3 --follow-tags
+    ```
 
-    * Update the [[CDN Links]] Wiki page with their respective updated [Subresource integrity (SRI)](https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity) hashes.
+* Create a pull request from your release branch against `master`.
 
-      The code below will generate an SRI hash for both files.
+* Create a pull request from `master` against `develop`.
 
-      ```bash
-      shasum -b -a 384 umd/embedded.development.js | xxd -r -p | base64
-      shasum -b -a 384 umd/embedded.production.min.js | xxd -r -p | base64
-      ```
+## Managing the Release
 
-      An SRI hash should look something like this:
+* Update the [[Changelog]].
+
+* Verify the release was successful.
+
+    * [Npm](https://npmjs.org/package/hellosign-embedded)
+    * CDN
+      * http://s3.amazonaws.com/cdn.hellosign.com/public/js/hellosign-embedded/1.2.3/embedded.development.js
+      * http://s3.amazonaws.com/cdn.hellosign.com/public/js/hellosign-embedded/1.2.3/embedded.production.min.js
+
+* Update the [[CDN Links]] Wiki page with the new their respective updated [Subresource integrity (SRI)](https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity) hashes.
+
+  The code below will generate an SRI hash for both files.
+
+  ```bash
+  shasum -b -a 384 umd/embedded.development.js | xxd -r -p | base64
+  shasum -b -a 384 umd/embedded.production.min.js | xxd -r -p | base64
+  ```
+
+  An SRI hash should look something like this:
   
-      ```
-      Q/ibbr95rt5D6uucyeZ6LDxS530o36rQvhLbfy3046PKgC3ynx1CIfZ/dV/XscCM
-      ```
+  ```
+  Q/ibbr95rt5D6uucyeZ6LDxS530o36rQvhLbfy3046PKgC3ynx1CIfZ/dV/XscCM
+  ```
