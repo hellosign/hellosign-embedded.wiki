@@ -8,7 +8,7 @@
 
 # Migrating from v1 to v2
 
-Initially released in early 2016, HelloSign Embedded is a major part of HelloSign's offering, with thousands of active users every day. However, over the years, the code had become difficult to maintain, and adding new features often resulted in regression or new bugs. It was then decided that we would rebuild HelloSign Embedded from the ground up using modern web standards and syntax, improved testing, improved documentation, and improved capability.
+Initially released in early 2016, HelloSign Embedded is a major part of HelloSign's offering, with thousands of active users every day. However, over the years, the code had become difficult to maintain, and adding new features often resulted in regression or new bugs. It was then decided that it would be rebuilt from the ground up using modern web standards and syntax, improved testing, improved documentation, and improved capability.
 
 From a high level, there are a few notable differences between v1 and v2:
 
