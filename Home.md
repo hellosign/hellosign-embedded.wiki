@@ -1,7 +1,5 @@
 ### Welcome
 
-🚧 This Wiki is currently under construction. Please check back later, thanks! 🚧 
-
 Hello and welcome to the HelloSign Embedded wiki! Here you will usage guides, API documentation, frequently asked questions, and other (hopefully) useful tidbits. Additional links can be found in the sidebar. 👉
 
 Find something incorrect or missing? [Shoot us an email](mailto:api@hellosign.com?subject=%5BHelloSign%20Embedded%5D%20Wiki%20Feedback) or [create an issue](https://github.com/hellofax/hellosign-embedded/issues/new?labels=wiki).
