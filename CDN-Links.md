@@ -47,3 +47,10 @@ const client = new window.HelloSign({
 
 client.open(signUrl);
 ```
+
+
+<br/>
+<br/>
+<hr/>
+
+Last updated by [@nathanbuchar](https://github.com/nathanbuchar) on Sep. 7, 2018.
