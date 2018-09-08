@@ -1,4 +1,4 @@
-# Release SDLC
+# Release Lifecycle
 
 ###### Table of Contents
 * [Creating Releases](#)
