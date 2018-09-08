@@ -26,14 +26,16 @@ Below is HelloSign Embedded's license in its entirety.
 > OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 > SOFTWARE.
 
+<br/>
+
+Questions regarding licensing can be directed [here](mailto:apisupport@hellosign.com?subject=%5BHelloSign%20Embedded%5D%20Licensing).
+
 
 <br/>
 <br/>
 <hr/>
 
-Last updated by [@nathanbuchar](https://github.com/nathanbuchar) on Sep. 4, 2018.
-
-Questions regarding licensing can be directed [here](mailto:apisupport@hellosign.com?subject=%5BHelloSign%20Embedded%5D%20Licensing).
+Last updated by [@nathanbuchar](https://github.com/nathanbuchar) on Sep. 7, 2018.
 
 
 
