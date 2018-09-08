@@ -5,7 +5,7 @@ Below you will find links to the API documentation, frequently asked questions, 
 * [Home](./)
 * [[Quickstart]]
 * [[API Documentation (v2)]]
-* [Changelog](../CHANGELOG.md)
+* [Changelog](../blob/master/CHANGELOG.md)
 * [[License]]
 
 <hr/>
