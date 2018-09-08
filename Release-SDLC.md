@@ -1,5 +1,3 @@
-# Release Lifecycle
-
 ###### Table of Contents
 * [Creating Releases](#)
   * [Beta Releases](#)
