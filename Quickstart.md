@@ -1,3 +1,5 @@
+> ⚠️ This article is for an unreleased version of HelloSign Embedded. Please do not use it for reference.
+
 ###### Table of Contents
 
 * [Introduction](#introduction)
@@ -5,11 +7,9 @@
 * [Creating the Signature Request](#creating-the-signature-request)
 * [Embedding the Signature Request](#embedding-the-signature-request)
 
-***
+---
 
 ## Introduction
-
-> ⚠️ This article is for an unreleased version of HelloSign Embedded. Please do not use it for reference.
 
 This quickstart guide will walk you through creating a signature request via HelloSign's API, obtaining its embedded signing URL, and then opening the embedded signature request in your own webapp using the HelloSign Embedded library.
 
