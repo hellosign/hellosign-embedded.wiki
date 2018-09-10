@@ -1,8 +1,8 @@
 ###### Table of Contents
-* [Creating Releases](#)
-  * [Beta Releases](#)
-  * [Stable Releases](#)
-* [Verifying Releases](#)
+* [Creating Releases](#creating-releases)
+  * [Beta Releases](#beta-releases)
+  * [Stable Releases](#stable-releases)
+* [Managing Releases](#managing-releases)
 
 ## Creating Releases
 
@@ -78,9 +78,9 @@ When your changes are thoroughly code reviewed and tested, it's time to create a
     * Create a pull request from your release branch against `develop`.
 
 
-## Verifying Releases
+## Managing Release
 
-After releasing a new stable version of HelloSign Embedded, it is necessary to update the CDN links as well as verify the release was successful by checking the release channels.
+After releasing a new stable version of HelloSign Embedded, it is necessary to update the CDN links and other documentation as well as verify the release was successful by checking the release channels.
 
 1. Verify the release was successful.
 
@@ -118,6 +118,9 @@ After releasing a new stable version of HelloSign Embedded, it is necessary to u
       ```
       sha384-Q/ibbr95rt5D6uucyeZ6LDxS530o36rQvhLbfy3046PKgC3ynx1CIfZ/dV/XscCM
       ```
+
+3. Update the [[Release Schedule | Release-Schedule]], if applicable.
+
 
 
 <br/>
