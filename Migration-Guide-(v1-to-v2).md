@@ -1,10 +1,4 @@
-<br/>
-<br/>
-
-⚠️ **NOTE: This article is for an unreleased version of HelloSign Embedded. Please do not use it for reference** ⚠️ 
-
-<br/>
-<br/>
+> ⚠️ This article is for an unreleased version of HelloSign Embedded. Please do not use it for reference.
 
 # Migrating from v1 to v2
 
