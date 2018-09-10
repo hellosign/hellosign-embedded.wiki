@@ -1,20 +1,19 @@
-<br/>
-<br/>
-
-⚠️ **NOTE: This article is for an unreleased version of HelloSign Embedded. Please do not use it for reference** ⚠️ 
-
-<br/>
-<br/>
-
-# Sending Your First Signature Request
-
 ###### Table of Contents
 
+* [Introduction](#introduction)
 * [Prerequisites](#prerequisites)
 * [Creating the Signature Request](#creating-the-signature-request)
 * [Embedding the Signature Request](#embedding-the-signature-request)
 
 ***
+
+## Introduction
+
+> ⚠️ This article is for an unreleased version of HelloSign Embedded. Please do not use it for reference.
+
+This quickstart guide will walk you through creating a signature request via HelloSign's API, obtaining its embedded signing URL, and then opening the embedded signature request in your own webapp using the HelloSign Embedded library.
+
+Before we begin, make sure you have all the necessary prerequisites:
 
 ## Prerequisites
 
@@ -31,7 +30,7 @@
 
 Before you can sign a document using HelloSign Embedded, you first need a document to sign. Let's create a new signature request with your API Client using the HelloSign API (v3).
 
-1. With your **API Key** and your app's **Client ID** handy, let's make an API call to HelloSign's [`POST /signature_request/create_embedded`](https://app.hellosign.com/api/reference#send_embedded_signature_request) endpoint to create the embedded signature request. For this step we'll be using a simple cURL call through the command line, but you can also use the [HelloSign Node.js SDK](https://npmjs.com/package/hellosign-sdk) or any one of [HelloSign's other official SDKs](https://app.hellosign.com/api/libraries).
+1. With your **API Key** and your API app's **Client ID** handy, let's make an API call to HelloSign's [`POST /signature_request/create_embedded`](https://app.hellosign.com/api/reference#send_embedded_signature_request) endpoint to create the embedded signature request. For this step we'll be using a simple cURL call through the command line, but you can also use the [HelloSign Node.js SDK](https://npmjs.com/package/hellosign-sdk) or any one of [HelloSign's other official SDKs](https://app.hellosign.com/api/libraries).
 
     Copy the code below and be sure to replace some fields with your own information.
 
@@ -158,4 +157,4 @@ Now that we have the embedded signing URL, we can pass it to HelloSign Embedded 
 <br/>
 <hr/>
 
-Last updated by [@nathanbuchar](https://github.com/nathanbuchar) on Sep. 7, 2018.
+Last updated by [@nathanbuchar](https://github.com/nathanbuchar) on Sep. 10, 2018.
