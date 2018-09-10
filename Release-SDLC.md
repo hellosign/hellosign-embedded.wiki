@@ -75,7 +75,7 @@ When your changes are thoroughly code reviewed and tested, it's time to create a
 
 3. Update the `develop` branch.
 
-    * Create a pull request from `master` against `develop`.
+    * Create a pull request from your release branch against `develop`.
 
 
 ## Verifying Releases
