@@ -38,7 +38,7 @@ The `integrity` and `crossorigin` attributes are used for [Subresource Integrity
 
 ## Usage
 
-The CDN version of HelloSign Embedded is wrapped in a [UMD (Universal Module Definition)](https://github.com/umdjs/umd). It is compatible with all major module loaders, but as a fallback attaches itself to the Window:
+The CDN version of HelloSign Embedded is wrapped in a [UMD (Universal Module Definition)](https://github.com/umdjs/umd). It is compatible with all major module loaders, but attaches itself to the Window as a fallback:
 
 ```js
 const client = new window.HelloSign({
@@ -53,4 +53,4 @@ client.open(signUrl);
 <br/>
 <hr/>
 
-Last updated by [@nathanbuchar](https://github.com/nathanbuchar) on Sep. 7, 2018.
+Last updated by [@nathanbuchar](https://github.com/nathanbuchar) on Sep. 10, 2018.
