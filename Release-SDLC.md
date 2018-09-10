@@ -78,7 +78,7 @@ When your changes are thoroughly code reviewed and tested, it's time to create a
     * Create a pull request from your release branch against `develop`.
 
 
-## Managing Release
+## Managing Releases
 
 After releasing a new stable version of HelloSign Embedded, it is necessary to update the CDN links and other documentation as well as verify the release was successful by checking the release channels.
 
