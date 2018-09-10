@@ -122,7 +122,6 @@ After releasing a new stable version of HelloSign Embedded, it is necessary to u
 3. Update the [[Release Schedule | Release-Schedule]], if applicable.
 
 
-
 <br/>
 <br/>
 <hr/>
