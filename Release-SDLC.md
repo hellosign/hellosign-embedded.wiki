@@ -124,4 +124,4 @@ After releasing a new stable version of HelloSign Embedded, it is necessary to u
 <br/>
 <hr/>
 
-Last updated by [@nathanbuchar](https://github.com/nathanbuchar) on Sep. 7, 2018.
+Last updated by [@nathanbuchar](https://github.com/nathanbuchar) on Sep. 10, 2018.
