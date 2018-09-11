@@ -463,11 +463,6 @@ client.on('sign', (data) => {
 [Back to top]
 
 
----
-
-Last updated by [@nathanbuchar](https://github.com/nathanbuchar) on Sep. 7, 2018
-
-
 
 
 [Back to top]: #table-of-contents
