@@ -121,4 +121,6 @@ After releasing a new stable version of HelloSign Embedded, it is necessary to u
       sha384-Q/ibbr95rt5D6uucyeZ6LDxS530o36rQvhLbfy3046PKgC3ynx1CIfZ/dV/XscCM
       ```
 
-3. Update the [[Release Schedule | Release-Schedule]], if applicable.
+3. Update the [[API Documentation|API Documentation (v2)]], if applicable.
+
+4. Update the [[Release Schedule | Release-Schedule]], if applicable.
