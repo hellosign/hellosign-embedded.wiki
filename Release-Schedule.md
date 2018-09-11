@@ -5,10 +5,3 @@
 | 2.x | Pending | 2018-10-10 |||
 
 Dates are subject to change.
-
-
-<br/>
-<br/>
-<hr/>
-
-Last updated by [@nathanbuchar](https://github.com/nathanbuchar) on Sep. 10, 2018.
