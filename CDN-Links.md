@@ -6,10 +6,9 @@
 * [Usage](#usage)
 
 ---
+## CDN Links
 
 > Not up to date? Shoot, we dropped the ball. [Open an issue](https://github.com/hellofax/hellosign-embedded/issues/new?labels=wiki&title=CDN%20links%20out%20of%20date).
-
-## CDN Links
 
 HelloSign Embedded is also available over HelloSign's CDN.
 
