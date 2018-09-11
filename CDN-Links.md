@@ -8,8 +8,6 @@
 ---
 ## CDN Links
 
-> Not up to date? Shoot, we dropped the ball. [Open an issue](https://github.com/hellofax/hellosign-embedded/issues/new?labels=wiki&title=CDN%20links%20out%20of%20date).
-
 HelloSign Embedded is also available over HelloSign's CDN.
 
 * ###### Development (Unminified)
@@ -50,3 +48,9 @@ const client = new window.HelloSign({
 
 client.open(signUrl);
 ```
+
+<br/>
+<br/>
+<hr/>
+
+CDN links not up to date? Shoot, we dropped the ball. [Open an issue](https://github.com/hellofax/hellosign-embedded/issues/new?labels=wiki&title=CDN%20links%20out%20of%20date).
