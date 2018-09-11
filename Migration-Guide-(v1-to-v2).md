@@ -141,10 +141,3 @@ client.on(HelloSign.events.SIGN, () => {
   console.log('The signature request was signed!');   
 });
 ```
-
-
-<br/>
-<br/>
-<hr/>
-
-Last updated by [@nathanbuchar](https://github.com/nathanbuchar) on Sep. 10, 2018.
