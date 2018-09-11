@@ -4,6 +4,8 @@
   * [Stable Releases](#stable-releases)
 * [Managing Releases](#managing-releases)
 
+---
+
 ## Creating Releases
 
 Before learning how to create releases, it's important to understand that HelloSign Embedded uses [Standard Version](https://github.com/conventional-changelog/standard-version) to manage releases.
@@ -120,10 +122,3 @@ After releasing a new stable version of HelloSign Embedded, it is necessary to u
       ```
 
 3. Update the [[Release Schedule | Release-Schedule]], if applicable.
-
-
-<br/>
-<br/>
-<hr/>
-
-Last updated by [@nathanbuchar](https://github.com/nathanbuchar) on Sep. 10, 2018.
