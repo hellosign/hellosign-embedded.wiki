@@ -1,3 +1,5 @@
+# Releases
+
 | Release | Status | Initial Release | Active LTS Start | End-of-life |
 | :-----: | :----- | :-------------: | :--------------: | :---------: |
 | [~0.x~](https://github.com/HelloFax/hellosign-embedded/releases/tag/v0.1.0) | End-of-life | 2016-04-15 | - | 2017-05-07 |
