@@ -29,8 +29,3 @@ Below is HelloSign Embedded's license in its entirety.
 <br/>
 
 Questions regarding licensing can be directed [here](mailto:apisupport@hellosign.com?subject=%5BHelloSign%20Embedded%5D%20Licensing).
-
-
-
-
-[Wiki Home]: ./
