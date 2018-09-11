@@ -34,7 +34,7 @@ HelloSign Embedded is also available over HelloSign's CDN.
 
 The `integrity` and `crossorigin` attributes are used for [Subresource Integrity (SRI) checking](https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity). This allows browsers to ensure that resources hosted on third-party servers have not been tampered with. Use of SRI is recommended as a best-practice, whenever libraries are loaded from a third-party source. Read more at [srihash.org](https://srihash.org).
 
-**Disclaimer:** By using a CDN, it cannot always be guaranteed that the requested resources will be available. To eliminate risk, we instead suggest you install our [npm package](https://npmjs.com/package/hellosign-embedded) or download and compile HelloSign Embedded from source on your own.
+**Disclaimer:** By using a CDN, it cannot be guaranteed that the requested resources will always be available. To mitigate risk, we instead suggest you install our [npm package](https://npmjs.com/package/hellosign-embedded) or download and compile HelloSign Embedded from source on your own.
 
 
 ## Usage
