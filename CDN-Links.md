@@ -1,12 +1,13 @@
-<br/>
-<br/>
+> ⚠️ This article is for an unreleased version of HelloSign Embedded. Please do not use it for reference.
 
-⚠️ **NOTE: This article is for an unreleased version of HelloSign Embedded. Please do not use it for reference** ⚠️ 
+###### Table of Contents
 
-<br/>
-<br/>
+* [CDN Links](#cdn-links)
+* [Usage](#usage)
 
-# CDN Links
+---
+
+## CDN Links
 
 HelloSign Embedded is also available over HelloSign's CDN.
 
@@ -47,10 +48,3 @@ const client = new window.HelloSign({
 
 client.open(signUrl);
 ```
-
-
-<br/>
-<br/>
-<hr/>
-
-Last updated by [@nathanbuchar](https://github.com/nathanbuchar) on Sep. 10, 2018.
