@@ -16,7 +16,7 @@ Initially released in early 2016, HelloSign Embedded is a major part of HelloSig
 
 From a high level, there are a few notable differences between v1 and v2:
 
-* **The HelloSign CDN is now legacy.**
+* **The HelloSign v1 CDN is now legacy.**
 
   If you installed HelloSign Embedded via our CDN:
 
