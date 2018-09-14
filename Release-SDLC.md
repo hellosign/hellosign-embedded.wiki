@@ -49,10 +49,10 @@ When your changes are thoroughly code reviewed and tested, it's time to create a
 
 1. Cut the release branch.
 
-    * Branch off of `develop` (example: `release/1.2.3`).
+    * Branch off of `develop` (example: `release/v1.2.3`).
 
       ```bash
-      git checkout -b release/1.2.3 develop
+      git checkout -b release/v1.2.3 develop
       ```
 
     * Create the new release.
@@ -66,7 +66,7 @@ When your changes are thoroughly code reviewed and tested, it's time to create a
     * Push to origin
 
       ```bash
-      git push origin release/1.2.3 --follow-tags
+      git push origin release/v1.2.3 --follow-tags
       ```
 
 2. Merge your release into `master`.
@@ -89,8 +89,8 @@ After releasing a new stable version of HelloSign Embedded, it is necessary to u
     * [Npm](https://npmjs.org/package/hellosign-embedded)
     * [GitHub Releases](https://github.com/HelloFax/hellosign-embedded/releases)
     * CDN
-      * https://cdn.hellosign.com/js/hellosign-embedded/1.2.3/embedded.development.js
-      * https://cdn.hellosign.com/js/hellosign-embedded/1.2.3/embedded.production.min.js
+      * https://cdn.hellosign.com/js/hellosign-embedded/v1.2.3/embedded.development.js
+      * https://cdn.hellosign.com/js/hellosign-embedded/v1.2.3/embedded.production.min.js
 
 2. Update the [[CDN Links]] Wiki page with updated [Subresource integrity (SRI)](https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity) hashes.
 
