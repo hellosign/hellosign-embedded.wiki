@@ -28,7 +28,7 @@ From a high level, there are a few notable differences between v1 and v2:
 
 * **`HelloSign` is now a class, not a singleton.**
 
-  In v2, you must instantiate a new HelloSign Embedded client in order to call `open()`.
+  In v2, you must instantiate a new HelloSign Embedded client in order to call `open()`. Instantiating a new client is akin to calling `init()` in HelloSign Embedded v1.
 
   ```diff
   - HelloSign.init('Your client id');
