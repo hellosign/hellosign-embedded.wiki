@@ -40,17 +40,21 @@ Create a new HelloSign Embedded client instance in order to embed a signature re
 
 ###### Examples
 
-```js
-const client = new HelloSign();
-```
+* Instantiate a new HelloSign Embedded client.
 
-```js
-const client = new HelloSign({
-  clientId: 'Your client ID',
-  debug: true,
-  locale: HelloSign.locales.ZH_CN
-});
-```
+  ```js
+  const client = new HelloSign();
+  ```
+
+* Instantiate a new HelloSign Embedded client with options.
+
+  ```js
+  const client = new HelloSign({
+    clientId: 'Your client ID',
+    debug: true,
+    locale: HelloSign.locales.ZH_CN
+  });
+  ```
 
 [Back to top]
 
@@ -77,17 +81,21 @@ Emits [`open`](#event-open).
 
 ###### Examples
 
-```js
-client.open(signUrl);
-```
+* Open the `signUrl` via HelloSign Embedded.
 
-```js
-client.open(signUrl, {
-  allowCancel: false,
-  debug: true,
-  locale: HelloSign.locales.ZH_CN
-});
-```
+  ```js
+  client.open(signUrl);
+  ```
+
+* Open the `signUrl` via HelloSign Embedded with options.
+
+  ```js
+  client.open(signUrl, {
+    allowCancel: false,
+    debug: true,
+    locale: HelloSign.locales.ZH_CN
+  });
+  ```
 
 [Back to top]
 
