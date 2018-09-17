@@ -121,9 +121,7 @@ client.close();
 
 ### on()
 
-**`client.on(event, callback[, context])`**
-
-Inherited from [`tiny-emitter`](https://www.npmjs.com/package/tiny-emitter).
+Inherited from [`tiny-emitter`](https://www.npmjs.com/package/tiny-emitter). Documentation can be found [here](https://www.npmjs.com/package/tiny-emitter#onevent-callback-context).
 
 ###### Example
 
@@ -139,9 +137,7 @@ client.on('sign', (data) => {
 
 ### once()
 
-**`client.once(event, callback[, context])`**
-
-Inherited from [`tiny-emitter`](https://www.npmjs.com/package/tiny-emitter).
+Inherited from [`tiny-emitter`](https://www.npmjs.com/package/tiny-emitter). Documentation can be found [here](https://www.npmjs.com/package/tiny-emitter#onceevent-callback-context).
 
 ###### Example
 
@@ -157,19 +153,25 @@ client.once('sign', (data) => {
 
 ### off()
 
-**`client.off(event[, callback])`**
+Inherited from [`tiny-emitter`](https://www.npmjs.com/package/tiny-emitter). Documentation can be found [here](https://www.npmjs.com/package/tiny-emitter#offevent-callback).
 
-Inherited from [`tiny-emitter`](https://www.npmjs.com/package/tiny-emitter).
+###### Examples
 
-###### Example
+* Unsubscribe a single `sign` event listener.
 
-```js
-const handleSign = (data) => {
-  console.log('The signature request was signed!');
-};
+  ```js
+  const handleSign = (data) => {
+    console.log('The signature request was signed!');
+  };
 
-client.off('sign', handleSign);
-```
+  client.off('sign', handleSign);
+  ```
+
+* Unsubscribe **all** `sign` event listeners.
+
+  ```js
+  client.off('sign');
+  ```
 
 [Back to top]
 
@@ -202,8 +204,6 @@ client.on('close', (evt) => {
 
 Emitted when the user creates the signature request template.
 
-**Note:** Embedded templating only.
-
 ###### Data
 
 * `title` *string* - The signature request template title.
@@ -223,11 +223,9 @@ client.on('createTemplate', (data) => {
 
 <br/>
 
-### Event: 'decline'
+### Event: 'decline' (signing)
 
 Emitted when the user declines the signature request (if `allow_decline=1`).
-
-**Note:** Embedded signing only.
 
 ###### Data
 
@@ -339,8 +337,6 @@ client.on('open', (data) => {
 
 Emitted when the user reassigns the signature request (if `allow_reassign=1`).
 
-**Note:** Embedded signing only.
-
 ###### Data
 
 * `signatureId` *string* - The signature ID.
@@ -364,8 +360,6 @@ client.on('reassign', (data) => {
 
 Emitted when the user sends the signature request.
 
-**Note:** Embedded requesting only.
-
 ###### Data
 
 * `signatureId` *string* - The signature ID.
@@ -386,8 +380,6 @@ client.on('send', (data) => {
 ### Event: 'sign'
 
 Emitted when the user signs the signature request.
-
-**Note:** Embedded signing only.
 
 ###### Data
 
