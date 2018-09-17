@@ -202,6 +202,17 @@ Inherited from [`tiny-emitter`](https://www.npmjs.com/package/tiny-emitter). Doc
 
 A HelloSign Embedded `client` instance emits the following events:
 
+* [`close`](#event-close)
+* [`createTemplate`](#event-createtemplate)
+* [`decline`](#event-decline)
+* [`error`](#event-error)
+* [`initialize`](#event-initialize)
+* [`message`](#event-message)
+* [`open`](#event-open)
+* [`reassign`](#event-reassign)
+* [`send`](#event-send)
+* [`sign`](#event-sign)
+
 <br/>
 
 ### Event: 'close'
@@ -243,7 +254,7 @@ client.on('createTemplate', (data) => {
 
 <br/>
 
-### Event: 'decline' (signing)
+### Event: 'decline'
 
 Emitted when the user declines the signature request (if `allow_decline=1`).
 
