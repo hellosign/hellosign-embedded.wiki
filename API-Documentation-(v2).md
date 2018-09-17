@@ -9,7 +9,8 @@
     * [`once()`](#once)
     * [`off()`](#off)
   * [Events](#events)
-  
+* [Options](#options)
+
 ---
 
 # Class: HelloSign
@@ -35,69 +36,7 @@ Create a new HelloSign Embedded client instance in order to embed a signature re
 
 ###### Parameters
 
-* `options` *Object* (optional)
-
-  * `allowCancel` *boolean*
-
-    Whether or not to allow the user to cancel the signature request by showing a close button.
-
-    Default: `true`
- 
-  * `clientId` *string*
-
-    The client ID for your API app.
-
-    **Note:** This must be specified in at least one place: either here or in the `options` of [`client.open()`](#open).
-
-  * `container` *HTMLElement*
-
-    An HTML element in the DOM which the embedded signature request iFrame will be appended to. By default, HelloSign Embedded will open in a modal.
-
-  * `debug` *boolean*
-
-    Whether or not to display debug information in the console from the HelloSign app.
-
-    Default: `false`
-
-  * `hideHeader` *boolean*
-
-    Whether or not to hide the signature request header. Only honored for customers with embedded branding.
-
-    Default: `false`
-
-  * `locale` *string*
-
-    The code for the language to use in the embedded request. Use `HelloSign.locales` to view an enumerable of supported locale codes.
-
-    Default: `"en_US"`
-
-  * `redirectTo` *string*
- 
-    A URL pointing to where to redirect to after the embedded signature request has been completed by the user.
-
-  * `requestingEmail` *string*
- 
-    The email of the account issuing the signature request.
-
-    **Note:** This option is only necessary for *Me and Others* type signature requests. If it is required, either specify it here or in the `options` of [`client.open()`](#open).
-
-  * `skipDomainVerification` *boolean*
-
-    Whether or not to skip domain verification. Useful for testing signature requests on developer domains that don't match the API app's domain (like `localhost`).
-
-    **Note:** Only honored if the signature request was created with `test_mode=1`.
-
-    Default: `false`
-
-  * `timeout` *number*
-
-    How long (in milliseconds) to wait for the HelloSign app to initialize before aborting.
-
-    Default: `30000` (30 seconds)
-
-  * `whiteLabeling` *Object*
-
-    An object used to customize the signer experience for premium users with white-labeling capabilities.
+* `options` *Object* (optional) - See [Options](#options).
 
 ###### Example
 
@@ -130,21 +69,7 @@ Emits [`open`](#event-open).
 ###### Parameters
 
 * `url` *string* - The url to open with HelloSign Embedded.
-* `options` *Object* (optional)
-
-  * `clientId` *string*
-
-    The client ID for your API app.
-
-    **Note:** If `clientId` was not specified when the HelloSign Embedded client was instantiated, it **must** be defined here.
-
-  * `requestingEmail` *string*
- 
-    The email of the account issuing the signature request.
-
-    **Note:** This option is only necessary for *Me and Others* type signature requests. If `requestingEmail` is required and was not specified when the HelloSign Embedded client was instantiated, it **must** be defined here.
-
-  For additional options, see [Class: HelloSign options](#parameters).
+* `options` *Object* (optional) - See [Options](#options).
 
 ###### Example
 
@@ -462,6 +387,72 @@ client.on('sign', (data) => {
 
 [Back to top]
 
+
+# Options
+
+* `allowCancel` *boolean*
+
+  Whether or not to allow the user to cancel the signature request by showing a close button.
+
+  Default: `true`
+
+* `clientId` *string*
+
+  The client ID for your API app.
+
+  **Note:** This must be specified in at least one place: either when instantiating a new [HelloSign Embedded](#class-hellosign) client, or in the `options` of [`client.open()`](#open).
+
+* `container` *HTMLElement*
+
+  An HTML element in the DOM which the embedded signature request iFrame will be appended to. By default, HelloSign Embedded will open in a modal.
+
+* `debug` *boolean*
+
+  Whether or not to display debug information in the console from the HelloSign app.
+
+  Default: `false`
+
+* `hideHeader` *boolean*
+
+  Whether or not to hide the signature request header. Only honored for customers with embedded branding.
+
+  Default: `false`
+
+* `locale` *string*
+
+  The code for the language to use in the embedded request. Use `HelloSign.locales` to view an enumerable of supported locale codes.
+
+  Default: `"en_US"`
+
+* `redirectTo` *string*
+
+  A URL pointing to where to redirect to after the embedded signature request has been completed by the user.
+
+* `requestingEmail` *string*
+
+  The email of the account issuing the signature request.
+
+  **Note:** This option is only necessary for *Me and Others* type signature requests. If it is required, either specify when instantiating a new [HelloSign Embedded](#class-hellosign) client, or in the `options` of [`client.open()`](#open).
+
+* `skipDomainVerification` *boolean*
+
+  Whether or not to skip domain verification. Useful for testing signature requests on developer domains that don't match the API app's domain (like `localhost`).
+
+  **Note:** Only honored if the signature request was created via the API with `test_mode=1`.
+
+  Default: `false`
+
+* `timeout` *number*
+
+  How long (in milliseconds) to wait for the HelloSign app to initialize before aborting.
+
+  Default: `30000` (30 seconds)
+
+* `whiteLabeling` *Object*
+
+  An object used to customize the signer experience for premium users with white-labeling capabilities.
+
+[Back to top]
 
 
 
