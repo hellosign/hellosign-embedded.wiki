@@ -123,13 +123,23 @@ client.close();
 
 Inherited from [`tiny-emitter`](https://www.npmjs.com/package/tiny-emitter). Documentation can be found [here](https://www.npmjs.com/package/tiny-emitter#onevent-callback-context).
 
-###### Example
+###### Examples
 
-```js
-client.on('sign', (data) => {
-  console.log('The signature request was signed!');
-});
-```
+* Log when the signature request has been signed.
+
+  ```js
+  client.on('sign', (data) => {
+    console.log('The signature request was signed!');
+  });
+  ```
+
+* Log when the signature request has been reassigned.
+
+  ```js
+  client.on('reassign', (data) => {
+    console.log(`The signature request was reassigned to ${data.email}`);
+  });
+  ```
 
 [Back to top]
 
@@ -139,13 +149,23 @@ client.on('sign', (data) => {
 
 Inherited from [`tiny-emitter`](https://www.npmjs.com/package/tiny-emitter). Documentation can be found [here](https://www.npmjs.com/package/tiny-emitter#onceevent-callback-context).
 
-###### Example
+###### Examples
 
-```js
-client.once('sign', (data) => {
-  console.log('The signature request was signed!');
-});
-```
+* Only once log when the signature request has been signed.
+
+  ```js
+  client.once('sign', (data) => {
+    console.log('The signature request was signed!');
+  });
+  ```
+
+* Only once log when the signature request has been reassigned.
+
+  ```js
+  client.once('reassign', (data) => {
+    console.log(`The signature request was reassigned to ${data.email}`);
+  });
+  ```
 
 [Back to top]
 
@@ -257,7 +277,7 @@ Emitted when the HelloSign app encounters an error.
 
 ```js
 client.on('error', (data) => {
-  console.log('Something went wrong! Please try again.');
+  console.log(`Something went wrong! Please try again. Error code: ${data.code}`);
 
   client.close();
 });
@@ -281,7 +301,7 @@ Emitted when the HelloSign app embedded in the iFrame has initialized.
 
 ```js
 client.on('initialize', (data) => {
-  console.log('The app has initialized');
+  console.log(`The app has initialized the signature request (id: ${data.signatureId})');
 });
 ```
 
@@ -325,7 +345,7 @@ Emitted when the HelloSign Embedded window has opened.
 
 ```js
 client.on('open', (data) => {
-  console.log('The signature request was opened');
+  console.log(`The signature request was opened with ${data.iFrameUrl}`);
 });
 ```
 
@@ -369,7 +389,7 @@ Emitted when the user sends the signature request.
 
 ```js
 client.on('send', (data) => {
-  console.log('The signature request was sent!');
+  console.log(`The signature request was sent! (request id: ${signatureRequestId}`);
 });
 ```
 
@@ -389,7 +409,7 @@ Emitted when the user signs the signature request.
 
 ```js
 client.on('sign', (data) => {
-  console.log('The signature request was signed!');
+  console.log(`The signature request was signed! (id: ${signatureId})`);
 });
 ```
 
