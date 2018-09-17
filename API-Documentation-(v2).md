@@ -81,13 +81,13 @@ Emits [`open`](#event-open).
 
 ###### Examples
 
-* Open the `signUrl` via HelloSign Embedded.
+* Open the `signUrl` in the HelloSign Embedded client.
 
   ```js
   client.open(signUrl);
   ```
 
-* Open the `signUrl` via HelloSign Embedded with options.
+* Open the `signUrl` in the HelloSign Embedded client with options.
 
   ```js
   client.open(signUrl, {
