@@ -135,7 +135,7 @@ Now that we have the embedded signing URL, we can pass it to HelloSign Embedded 
     });
     ```
 
-    Or using CJS:
+    Or in Common JS style:
 
     ```js
     const HelloSign = require('hellosign-embedded');
