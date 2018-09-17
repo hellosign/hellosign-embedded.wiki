@@ -38,7 +38,11 @@ Create a new HelloSign Embedded client instance in order to embed a signature re
 
 * `options` *Object* (optional) - See [Options](#options).
 
-###### Example
+###### Examples
+
+```js
+const client = new HelloSign();
+```
 
 ```js
 const client = new HelloSign({
@@ -71,7 +75,11 @@ Emits [`open`](#event-open).
 * `url` *string* - The url to open with HelloSign Embedded.
 * `options` *Object* (optional) - See [Options](#options).
 
-###### Example
+###### Examples
+
+```js
+client.open(signUrl);
+```
 
 ```js
 client.open(signUrl, {
@@ -392,7 +400,7 @@ client.on('sign', (data) => {
 
 * `allowCancel` *boolean*
 
-  Whether or not to allow the user to cancel the signature request by showing a close button.
+  Whether or not to allow the user to cancel the signature request by showing a close button. This is only honored for embedded requesting or embedded templating.
 
   Default: `true`
 
