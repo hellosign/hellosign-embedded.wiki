@@ -36,6 +36,8 @@ Before creating a new release, you may first want to publish a number of betas t
       npm publish --tag DEV-4321
       ```
 
+    **Note:** You must specify a dist tag (`--tag`), otherwise the beta version will be published to `@latest` by default. This would be very bad.
+
 3. Push to GitHub.
 
     ```bash
