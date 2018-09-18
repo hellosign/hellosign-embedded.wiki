@@ -18,13 +18,13 @@ From a high level, there are a few notable differences between v1 and v2:
 
 * **The HelloSign v1 CDN is now legacy.**
 
-  If you installed HelloSign Embedded via our CDN:
+  If you installed HelloSign Embedded v1 via our CDN:
 
   ```html
   <script type="text/javascript" src="https://s3.amazonaws.com/cdn.hellosign.com/public/js/hellosign-embedded.LATEST.min.js"></script>
   ```
 
-  It will no longer be updated. This is because modifying `hellosign-embedded.LATEST.min.js` will introduce breaking changes to thousands of users because `LATEST` has no adequate versioning control system. Instead, we **highly recommend** you install our [`hellosign-embedded` package](https://npmjs.com/package/hellosign-embedded) from [npm](https://npmjs.com). If this is not an option for you, HelloSign is still available [[via CDN|CDN Links]], but we cannot guarantee uptime.
+  It will no longer be updated. This is because modifying `hellosign-embedded.LATEST.min.js` will introduce breaking changes to thousands of users because `LATEST` has no adequate versioning control system. Instead, we **highly recommend** you install our [`hellosign-embedded` package](https://npmjs.com/package/hellosign-embedded) from [npm](https://npmjs.com). If this is not an option for you, HelloSign Embedded v2 is will be available [[via CDN|CDN Links]], but we cannot guarantee uptime.
 
 * **`HelloSign` is now a class, not a singleton.**
 
