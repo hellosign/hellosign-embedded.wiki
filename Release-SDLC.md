@@ -102,6 +102,12 @@ After releasing a new stable version of HelloSign Embedded, it is necessary to u
       git checkout master && git pull origin master
       ```
 
+    * Make sure you have the latest files.
+
+      ```bash
+      npm run build
+      ```
+
     * Generate the SRI hash for both files.
 
       The code below will generate an SRI hash for both files. They will be different.
