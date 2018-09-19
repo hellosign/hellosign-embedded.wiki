@@ -222,7 +222,7 @@ Emitted when the HelloSign Embedded window has closed. Usually this happens when
 ###### Example
 
 ```js
-client.on('close', (evt) => {
+client.on('close', () => {
   console.log('The signature request was closed');
 });
 ```
