@@ -206,9 +206,9 @@ A HelloSign Embedded `client` instance emits the following events:
 * [`createTemplate`](#event-createtemplate)
 * [`decline`](#event-decline)
 * [`error`](#event-error)
-* [`initialize`](#event-initialize)
 * [`message`](#event-message)
 * [`open`](#event-open)
+* [`ready`](#event-ready)
 * [`reassign`](#event-reassign)
 * [`send`](#event-send)
 * [`sign`](#event-sign)
@@ -298,28 +298,6 @@ client.on('error', (data) => {
 
 <br/>
 
-### Event: 'initialize'
-
-Emitted when the HelloSign app embedded in the iFrame has initialized.
-
-**Note:** Embedded signing only.
-
-###### Data
-
-* `signatureId` *string* - The signature ID.
-
-###### Example
-
-```js
-client.on('initialize', (data) => {
-  console.log(`The app has initialized the signature request (id: ${data.signatureId})');
-});
-```
-
-[Back to top]
-
-<br/>
-
 ### Event: 'message'
 
 Emitted when HelloSign Embedded has received a [cross-origin window message](https://developer.mozilla.org/en-US/docs/Web/API/MessageEvent) from the HelloSign app.
@@ -357,6 +335,28 @@ Emitted when the HelloSign Embedded window has opened.
 ```js
 client.on('open', (data) => {
   console.log(`The signature request was opened with ${data.iFrameUrl}`);
+});
+```
+
+[Back to top]
+
+<br/>
+
+### Event: 'ready'
+
+Emitted when the HelloSign app embedded in the iFrame has initialized and the signature request is ready.
+
+**Note:** Embedded signing only.
+
+###### Data
+
+* `signatureId` *string* - The signature ID.
+
+###### Example
+
+```js
+client.on('ready', (data) => {
+  console.log(`The app has initialized the signature request (id: ${data.signatureId})');
 });
 ```
 
