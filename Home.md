@@ -1,3 +1,7 @@
+> ⚠️ **Note:** Some articles in this Wiki are intended for HelloSign Embedded **v2**. If you are using HelloSign Embedded v1, please refer to [the documentation on our website](https://hellosign.com/api/documentation).
+
+<br/>
+
 ### Welcome
 
 Hello and welcome to the HelloSign Embedded wiki! Here you will usage guides, API documentation, frequently asked questions, and other (hopefully) useful tidbits. Additional links can be found in the sidebar. 👉
