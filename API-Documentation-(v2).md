@@ -1,4 +1,6 @@
-> ⚠️ This article is for an unreleased version of HelloSign Embedded. Please do not use it for reference.
+> ⚠️ **Note:** This article is intended for HelloSign Embedded **v2**. If you are using HelloSign Embedded v1, please refer to [the documentation on our website](https://hellosign.com/api/documentation).
+
+<br/>
 
 ###### Table of Contents
 * [Class: HelloSign](#class-hellosign)
