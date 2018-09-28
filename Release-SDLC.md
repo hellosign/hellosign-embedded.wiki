@@ -60,7 +60,7 @@ When your changes are thoroughly code reviewed and tested, it's time to create a
     * Create the new release.
 
       ```bash
-      npm run release
+      npm run release -- --release-as 1.2.3
       ```
 
       This script uses [Conventional Changelog](https://github.com/conventional-changelog/conventional-changelog) to automatically compiles [properly-formatted](https://conventionalcommits.org/) git metadata and update the Changelog.
