@@ -460,7 +460,7 @@ client.on('sign', (data) => {
 <br/>
 
 
-$ Type: SignerRole
+# Type: SignerRole
 
 ###### Properties
 
