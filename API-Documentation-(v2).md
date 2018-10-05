@@ -11,7 +11,9 @@
     * [`once()`](#once)
     * [`off()`](#off)
   * [Events](#events)
-* [Options](#options)
+* [Type: Signature](#type-signature)
+* [Type: SignerRole](#type-signerrole)
+* [Type: Options](#type-options)
 
 ---
 
@@ -38,7 +40,7 @@ Create a new HelloSign Embedded client instance in order to embed a signature re
 
 ###### Parameters
 
-* `options` *Object* (optional) - See [Options](#options).
+* `options` *Object* (optional) - See [Type: Options](#type-options).
 
 ###### Examples
 
@@ -79,7 +81,7 @@ Emits [`open`](#event-open).
 ###### Parameters
 
 * `url` *string* - The url to open with HelloSign Embedded.
-* `options` *Object* (optional) - See [Options](#options).
+* `options` *Object* (optional) - See [Type: Options](#type-options).
 
 ###### Examples
 
@@ -239,16 +241,18 @@ Emitted when the user creates the signature request template.
 
 ###### Data
 
-* `title` *string* - The signature request template title.
-* `message` *string* - The signature request template message.
-* `signerRoles` *Array<string>* - The signature request template signer roles.
-* `signatureRequestInfo` *Object* - The signature request template info.
+* `templateId` *string* - The template ID.
+* `templateInfo` *Object*
+  * `title` *string* - The signature request template title.
+  * `message` *string* - The signature request template message.
+  * `signerRoles` *SignerRole[]* - The signature request template signer roles. See [Type: SignerRole](#type-signerrole).
+  * `ccRoles` *string[]* - The signature request template info.
 
 ###### Example
 
 ```js
 client.on('createTemplate', (data) => {
-  console.log(`The signature request template "${data.title}" was created!`);
+  console.log(`The signature request template "${data.templateInfo.title}" was created!`);
 });
 ```
 
@@ -395,14 +399,18 @@ Emitted when the user sends the signature request.
 
 ###### Data
 
-* `signatureId` *string* - The signature ID.
 * `signatureRequestId` *string* - The signature request ID.
+* `signatureRequestInfo` *Object*
+  * `title` *string* - The signature request title.
+  * `message` *string* - The signature request message.
+  * `signatures` *Signature[]* - The signature request signatures. See [Type: Signature](#type-signature).
+  * `ccEmailAddresses` *string[]* - The signature request CC emails.
 
 ###### Example
 
 ```js
 client.on('send', (data) => {
-  console.log(`The signature request was sent! (request id: ${signatureRequestId}`);
+  console.log(`The signature request was sent! (request id: ${data.signatureRequestId}`);
 });
 ```
 
@@ -422,14 +430,51 @@ Emitted when the user signs the signature request.
 
 ```js
 client.on('sign', (data) => {
-  console.log(`The signature request was signed! (id: ${signatureId})`);
+  console.log(`The signature request was signed! (id: ${data.signatureId})`);
 });
 ```
 
 [Back to top]
 
+<br/>
 
-# Options
+
+# Type: Signature
+
+###### Properties
+
+* `signer_name` *string*
+
+  The signer's name.
+  
+* `signer_email_address` *string*
+
+  The signer's email address. This is the email where the signature request will be sent to.
+
+* `order` *?number*
+
+  The signer's position within a signature request. If there are multiple signers assigned to a signature request and order is enforced, all signers will be given a place in line. May be `null`.
+
+[Back to top]
+
+<br/>
+
+
+Type: SignerRole
+
+###### Properties
+
+* `name` *string*
+* `order` *number*
+
+[Back to top]
+
+<br/>
+
+
+# Type: Options
+
+###### Properties
 
 * `allowCancel` *boolean*
 
