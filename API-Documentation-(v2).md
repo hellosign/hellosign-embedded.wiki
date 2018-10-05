@@ -246,7 +246,7 @@ Emitted when the user creates the signature request template.
   * `title` *string* - The signature request template title.
   * `message` *string* - The signature request template message.
   * `signerRoles` *SignerRole[]* - The signature request template signer roles. See [Type: SignerRole](#type-signerrole).
-  * `ccRoles` *string[]* - The signature request template info.
+  * `ccRoles` *string[]* - The signature request template CC roles.
 
 ###### Example
 
@@ -311,7 +311,7 @@ Emitted when HelloSign Embedded has received a [cross-origin window message](htt
 ###### Data
 
 * `type` *string* - The window event message type. See [`HelloSign.messages`](#static-properties).
-* `payload` *Object* - Data relevant to the window message event, if applicable. Not all window message events will contain a payload.
+* `payload` *?Object* - Data relevant to the window message event, if applicable. Not all window message events will contain a payload.
 
 ###### Example
 
@@ -377,8 +377,8 @@ Emitted when the user reassigns the signature request (if `allow_reassign=1`).
 ###### Data
 
 * `signatureId` *string* - The signature ID.
-* `name` *string* - The name of the reasignee.
-* `email` *string* - The email of the reasignee.
+* `name` *string* - The name of the reassignee.
+* `email` *string* - The email of the reassignee.
 * `reason` *string* - The reason given by the user why the signature request was reassigned.
 
 ###### Example
