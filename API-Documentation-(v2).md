@@ -206,10 +206,12 @@ Inherited from [`tiny-emitter`](https://www.npmjs.com/package/tiny-emitter). Doc
 
 A HelloSign Embedded `client` instance emits the following events:
 
+* [`cancel`](#event-cancel)
 * [`close`](#event-close)
 * [`createTemplate`](#event-createtemplate)
 * [`decline`](#event-decline)
 * [`error`](#event-error)
+* [`finish`](#event-finish)
 * [`message`](#event-message)
 * [`open`](#event-open)
 * [`ready`](#event-ready)
@@ -219,15 +221,31 @@ A HelloSign Embedded `client` instance emits the following events:
 
 <br/>
 
+### Event: 'cancel'
+
+Emitted when the signature request or template was canceled by the user by either pressing the close button or selecting "close" from the dropdown list.
+
+###### Example
+
+```js
+client.on('cancel', () => {
+  console.log('The signature request was canceled');
+});
+```
+
+[Back to top]
+
+<br/>
+
 ### Event: 'close'
 
-Emitted when the HelloSign Embedded window has closed. Usually this happens when the user presses the close button in the top right (if `allowCancel: true`), or if they press the **Close Window** button after sending, signing, declining, or reassigning the signature request. May also occur if the app fails to initialize within the given timeout (`timeout`) and is aborted. If the `close` event fires before `sign` (or `reassign` if applicable), then it can be gathered that the user canceled the signature request.
+Emitted when the HelloSign Embedded window has closed.
 
 ###### Example
 
 ```js
 client.on('close', () => {
-  console.log('The signature request was closed');
+  console.log('The signature request window was closed');
 });
 ```
 
@@ -303,6 +321,23 @@ client.on('error', (data) => {
 [Back to top]
 
 <br/>
+
+### Event: 'finish'
+
+Emitted when the user has finished the signature request flow and have closed the window. This could mean that they have signed the request, reassigned it, or declined it.
+
+###### Example
+
+```js
+client.on('finish', () => {
+  console.log('The signature request was finished');
+});
+```
+
+[Back to top]
+
+<br/>
+
 
 ### Event: 'message'
 
