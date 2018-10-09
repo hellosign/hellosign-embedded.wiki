@@ -324,7 +324,7 @@ client.on('error', (data) => {
 
 ### Event: 'finish'
 
-Emitted when the user has finished the signature request flow and have closed the window. This could mean that they have signed the request, reassigned it, or declined it.
+Emitted when the user has finished the embedded template or signature request flow without cancelling. However, the user may have declined or reassigned the signature request.
 
 ###### Example
 
