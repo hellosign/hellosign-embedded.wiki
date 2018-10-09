@@ -10,7 +10,7 @@
 ---
 ## CDN Links
 
-HelloSign Embedded is also available over HelloSign's CDN.
+HelloSign Embedded is also available over HelloSign's global CDN (powered by CloudFront).
 
 * ###### Development (Unminified)
 
