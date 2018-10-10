@@ -89,7 +89,7 @@ After releasing a new stable version of HelloSign Embedded, it is necessary to u
 1. Verify the release was successful.
 
     * [Npm](https://npmjs.org/package/hellosign-embedded)
-    * [GitHub Releases](https://github.com/HelloFax/hellosign-embedded/releases)
+    * [GitHub Releases](../releases)
     * CDN
       * https://cdn.hellosign.com/embedded/v1.2.3/embedded.development.js
       * https://cdn.hellosign.com/embedded/v1.2.3/embedded.production.min.js
