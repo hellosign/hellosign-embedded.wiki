@@ -32,7 +32,7 @@ Before we begin, make sure you have all the necessary prerequisites:
 
 Before you can sign a document using HelloSign Embedded, you first need a document to sign. Let's create a new signature request with your API Client using the HelloSign API (v3).
 
-1. With your **API Key** and your API app's **Client ID** handy, let's make an API call to HelloSign's [`POST /signature_request/create_embedded`](https://app.hellosign.com/api/reference#send_embedded_signature_request) endpoint to create the embedded signature request. For this step we'll be using a simple cURL call through the command line, but you can also use the [HelloSign Node.js SDK](https://npmjs.com/package/hellosign-sdk) or any one of [HelloSign's other official SDKs](https://app.hellosign.com/api/libraries).
+1. With your **API Key** and your API app's **Client ID** handy, let's make an API call to HelloSign's [`POST /signature_request/create_embedded`](https://app.hellosign.com/api/reference#send_embedded_signature_request) endpoint to create the embedded signature request. For this step we'll be using a simple cURL call through the command line, but you can also use the [HelloSign Node.js SDK](https://npmjs.com/package/hellosign-sdk) or any one of [HelloSign's other official SDKs](https://app.hellosign.com/api/libraries). **Note:** It should go without saying that when building your app, _never_ use the SDKs or make any API calls on the frontend, as it will dangerously expose your secret API key. 
 
     Copy the code below and be sure to replace some fields with your own information.
 
