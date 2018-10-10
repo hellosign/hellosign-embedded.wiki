@@ -12,7 +12,7 @@
 
 ## Disclaimer
 
-By using a remote CDN, it cannot always be guaranteed that the HelloSign Embedded library will be available. To mitigate risk, we strongly suggest you install our [npm package](https://npmjs.com/package/hellosign-embedded), [download](../releases) HelloSign Embedded manually, or [[compile from source]] on your own.
+By using a remote CDN, it cannot always be guaranteed that the HelloSign Embedded library will be available. To mitigate risk, we strongly suggest you install our [npm package](https://npmjs.com/package/hellosign-embedded), [download HelloSign Embedded](../releases) manually, or [[compile from source]] on your own.
 
 
 ## CDN Links
