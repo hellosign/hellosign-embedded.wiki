@@ -17,13 +17,15 @@ By using a remote CDN, it cannot always be guaranteed that the HelloSign Embedde
 
 ## CDN Links
 
+> ⚠️ **Note:** These CDN links are not yet available. Please check back in a few days :-)
+
 HelloSign Embedded is also available over HelloSign's global CDN (powered by CloudFront).
 
 * ###### Development (Unminified)
 
   ```html
   <script
-    src="https://cdn.hellosign.com/public/js/embedded/2.0.0/embedded.development.js" 
+    src="https://cdn.hellosign.com/public/js/embedded/v2.0.0/embedded.development.js" 
     integrity="sha384-YMPRmjhRAF00agb2rA/V8Rz3uZCWJGXtZgf8t/EiEfi63bQItWVmZvHvBdDRCXDZ"
     crossorigin="anonymous">
   </script>
@@ -35,7 +37,7 @@ HelloSign Embedded is also available over HelloSign's global CDN (powered by Clo
 
   ```html
   <script
-    src="https://cdn.hellosign.com/public/js/embedded/2.0.0/embedded.production.min.js"
+    src="https://cdn.hellosign.com/public/js/embedded/v2.0.0/embedded.production.min.js"
     integrity="sha384-bC+leJo2K/GdEpwDixHO0XW/zLvlFhj//k7158IwbO59uZtmJRXZ5IpxlADC+cHh"
     crossorigin="anonymous">
   </script>
