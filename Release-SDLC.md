@@ -73,13 +73,13 @@ When your changes are thoroughly code reviewed and tested, it's time to create a
 
 2. Merge your release into `master`.
 
-    * Create a pull request "v1.2.3" from your release branch against `master`.
+    * Create a pull request with the title **v1.2.3** from your release branch against `master`.
 
       When the pull request has been merged, Travis will automatically build, test, and then deploy the release to npm and S3. After deployment, Travis will then automatically upload the dist files to new [HelloSign Embedded Release](https://github.com/HelloFax/hellosign-embedded/releases) on GitHub.
 
 3. Update the `develop` branch.
 
-    * Create a pull request "Update develop" from your updated `master` branch against `develop`.
+    * Create a pull request with the title **Update develop** from your updated `master` branch against `develop`.
 
 
 ## Managing Releases
