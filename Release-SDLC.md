@@ -10,35 +10,20 @@
 
 Before learning how to create releases, it's important to understand that HelloSign Embedded uses [Standard Version](https://github.com/conventional-changelog/standard-version) to manage releases.
 
+
 ### Beta Releases
 
 Before creating a new release, you may first want to publish a number of betas to help test new code.  For more information on creating pre-releases using Standard Version, click [here](https://github.com/conventional-changelog/standard-version#release-as-a-pre-release).
 
-1. In your feature branch, create a new beta release.
+1. Create a new beta release.
 
     ```bash
     npm run release:beta
     ```
 
-    This will create a new release tagged as `1.0.0-beta.0`.
+    This will create a new release tagged as `v2.0.0-beta.0`.
 
-2. (Optional) Publish to npm using [Dist Tags](https://docs.npmjs.com/getting-started/using-tags).
-
-    * As version:
-
-      ```bash
-      npm publish --tag 1.0.0-beta.0
-      ```
-
-    * As ticket:
-
-      ```bash
-      npm publish --tag DEV-4321
-      ```
-
-    **Note:** You must specify a dist tag (`--tag`), otherwise by default the beta version will be published to `@latest`. This would be very bad.
-
-3. Push to GitHub.
+2. Push to GitHub.
 
     ```bash
     git push origin --follow-tags
@@ -49,37 +34,43 @@ Before creating a new release, you may first want to publish a number of betas t
 
 When your changes are thoroughly code reviewed and tested, it's time to create a new stable release of HelloSign Embedded. For more information on cutting releases using Standard Version, click [here](https://github.com/conventional-changelog/standard-version#cut-a-release).
 
-1. Cut the release branch.
+1. Update master.
 
-    * Branch off of `develop` (example: `release/v1.2.3`).
+    * Create a pull request against master from develop.
+
+2. Create the release.
+
+    * When the pull request has been merged, pull the latest changes.
 
       ```bash
-      git checkout -b release/v1.2.3 develop
+      git checkout master
+      git pull origin master
       ```
 
     * Create the new release.
 
       ```bash
-      npm run release -- --release-as 1.2.3
+      npm run release
       ```
 
       This script uses [Conventional Changelog](https://github.com/conventional-changelog/conventional-changelog) to automatically compiles [properly-formatted](https://conventionalcommits.org/) git metadata and update the Changelog.
 
-    * Push to origin
+    * Push the release and tag to origin.
 
       ```bash
-      git push origin release/v1.2.3 --follow-tags
+      git push origin master --follow-tags
       ```
 
-2. Merge your release into `master`.
+3. Your release should now automatically deploy.
 
-    * Create a pull request with the title **v1.2.3** from your release branch against `master`.
+    When a new tag is pushed, Travis will automatically build, test, and then deploy the release to npm and S3. After deployment, Travis will then automatically upload the dist files to new [HelloSign Embedded Release](../releases) on GitHub.
 
-      When the pull request has been merged, Travis will automatically build, test, and then deploy the release to npm and S3. After deployment, Travis will then automatically upload the dist files to new [HelloSign Embedded Release](https://github.com/HelloFax/hellosign-embedded/releases) on GitHub.
+4. Update the `develop` branch.
 
-3. Update the `develop` branch.
-
-    * Create a pull request with the title **Update develop** from your updated `master` branch against `develop`.
+    ```bash
+    git checkout develop
+    git merge master
+    ```
 
 
 ## Managing Releases
