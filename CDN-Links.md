@@ -23,7 +23,7 @@ HelloSign Embedded is also available over HelloSign's global CDN (powered by Clo
 
   ```html
   <script
-    src="https://cdn.hellosign.com/js/embedded/2.0.0/embedded.development.js" 
+    src="https://cdn.hellosign.com/public/js/embedded/2.0.0/embedded.development.js" 
     integrity="sha384-Q/ibbr95rt5D6uucyeZ6LDxS530o36rQvhLbfy3046PKgC3ynx1CIfZ/dV/XscCM"
     crossorigin="anonymous">
   </script>
@@ -35,7 +35,7 @@ HelloSign Embedded is also available over HelloSign's global CDN (powered by Clo
 
   ```html
   <script
-    src="https://cdn.hellosign.com/js/embedded/2.0.0/embedded.production.min.js"
+    src="https://cdn.hellosign.com/public/js/embedded/2.0.0/embedded.production.min.js"
     integrity="sha384-imiT5ZubXqRo5fw/8sURXGiHHEEKkpv+GHJLWgClqM/HvUcFwtG4Jy0a5gaf6i/v"
     crossorigin="anonymous">
   </script>
