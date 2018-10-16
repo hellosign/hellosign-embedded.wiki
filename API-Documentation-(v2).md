@@ -223,7 +223,7 @@ A HelloSign Embedded `client` instance emits the following events:
 
 ### Event: 'cancel'
 
-Emitted when the signature request or template was canceled by the user by either pressing the close button or selecting "close" from the dropdown list.
+Emitted when the signature request or template was canceled by the user by either pressing the close button or selecting "close" from the "⋮" dropdown list.
 
 ###### Example
 
