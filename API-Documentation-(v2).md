@@ -280,7 +280,7 @@ client.on('createTemplate', (data) => {
 
 ### Event: 'decline'
 
-Emitted when the user declines the signature request (if `allow_decline=1`).
+Emitted when the user declines the signature request by selecting "decline" from the "⋮" dropdown list (if `allow_decline=1`).
 
 ###### Data
 
@@ -407,7 +407,7 @@ client.on('ready', (data) => {
 
 ### Event: 'reassign'
 
-Emitted when the user reassigns the signature request (if `allow_reassign=1`).
+Emitted when the user reassigns the signature request by selecting "reassign" from the "⋮" dropdown list (if `allow_reassign=1`).
 
 ###### Data
 
