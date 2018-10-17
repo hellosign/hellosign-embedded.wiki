@@ -87,19 +87,9 @@ After releasing a new stable version of HelloSign Embedded, it is necessary to u
 
 2. Update the [[CDN Links]] Wiki page with updated [Subresource integrity (SRI)](https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity) hashes.
 
-    * Checkout develop and pull the latest changes.
+    * [Download the latest release files](../releases).
 
-      ```bash
-      git checkout master && git pull origin master
-      ```
-
-    * Make sure you have the latest files.
-
-      ```bash
-      npm run build
-      ```
-
-    * Generate the SRI hash for both files.
+    * Generate the SRI hashes.
 
       The code below will generate an SRI hash for both files. They will be different.
   
@@ -111,15 +101,29 @@ After releasing a new stable version of HelloSign Embedded, it is necessary to u
       An SRI hash should look something like this:
   
       ```
-      Q/ibbr95rt5D6uucyeZ6LDxS530o36rQvhLbfy3046PKgC3ynx1CIfZ/dV/XscCM
+      YMPRmjhRAF00agb2rA/V8Rz3uZCWJGXtZgf8t/EiEfi63bQItWVmZvHvBdDRCXDZ
       ```
 
       These hashes alone aren't enough, it is necessary to prefix the hashes with the function we used to derive them (`SHA-384`) so that they can be interpreted by the browser. Example:
 
       ```
-      sha384-Q/ibbr95rt5D6uucyeZ6LDxS530o36rQvhLbfy3046PKgC3ynx1CIfZ/dV/XscCM
+      sha384-YMPRmjhRAF00agb2rA/V8Rz3uZCWJGXtZgf8t/EiEfi63bQItWVmZvHvBdDRCXDZ
       ```
 
-3. Update the [[API Documentation|API Documentation (v2)]], if applicable.
+3. Add the SHA-384 hashes to the release.
 
-4. Update the [[Release Schedule]], if applicable.
+    ```
+    ## SHA-384 Hashes
+
+    - **embedded.development.js**
+
+      `YMPRmjhRAF00agb2rA/V8Rz3uZCWJGXtZgf8t/EiEfi63bQItWVmZvHvBdDRCXDZ`
+
+    - **embedded.production.min.js**
+
+      `bC+leJo2K/GdEpwDixHO0XW/zLvlFhj//k7158IwbO59uZtmJRXZ5IpxlADC+cHh`
+    ```
+
+4. Update the [[API Documentation|API Documentation (v2)]], if applicable.
+
+5. Update the [[Release Schedule]], if applicable.
