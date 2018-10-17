@@ -94,8 +94,8 @@ After releasing a new stable version of HelloSign Embedded, it is necessary to u
       The code below will generate an SRI hash for both files. They will be different.
   
       ```bash
-      shasum -b -a 384 umd/embedded.development.js | xxd -r -p | base64
-      shasum -b -a 384 umd/embedded.production.min.js | xxd -r -p | base64
+      shasum -b -a 384 embedded.development.js | xxd -r -p | base64
+      shasum -b -a 384 embedded.production.min.js | xxd -r -p | base64
       ```
 
       An SRI hash should look something like this:
