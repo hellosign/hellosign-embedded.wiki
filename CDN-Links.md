@@ -17,6 +17,8 @@ By using a remote CDN, it cannot always be guaranteed that the HelloSign Embedde
 
 ## CDN Links
 
+> ⚠️ **Note:** CDN links are currently unavailable. Please check again in a few days!
+
 HelloSign Embedded is also available over HelloSign's global CDN (powered by CloudFront).
 
 * ###### Development (Unminified)
