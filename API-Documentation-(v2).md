@@ -529,10 +529,6 @@ client.on('sign', (data) => {
         <td>v2.0.1</td>
         <td>Honored in embedded signing.</td>
       </tr>
-      <tr>
-        <td>v2.0.0</td>
-        <td>Added in: v2.0.0</td>
-      </tr>
     </table>
   </details>
 
