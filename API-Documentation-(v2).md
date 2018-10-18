@@ -518,7 +518,25 @@ client.on('sign', (data) => {
 
 * `allowCancel` *boolean*
 
-  Whether or not to allow the user to cancel the signature request by showing a close button. This is only honored for embedded requesting or embedded templating.
+    <details>
+    <summary>History</summary>
+    <table>
+      <tr>
+        <th>Version</th>
+        <th>Changes</th>
+      </tr>
+      <tr>
+        <td>v2.0.1</td>
+        <td>Honored in embedded signing.</td>
+      </tr>
+      <tr>
+        <td>v2.0.0</td>
+        <td>Added in: v2.0.0</td>
+      </tr>
+    </table>
+  </details>
+
+  Whether or not to allow the user to cancel the signature request by showing a close button.
 
   Default: `true`
 
