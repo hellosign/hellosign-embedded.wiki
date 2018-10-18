@@ -85,9 +85,7 @@ After releasing a new stable version of HelloSign Embedded, it is necessary to u
       * https://cdn.hellosign.com/public/js/embedded/v1.2.3/embedded.development.js
       * https://cdn.hellosign.com/public/js/embedded/v1.2.3/embedded.production.min.js
 
-2. Update the [[CDN Links]] Wiki page with updated [Subresource integrity (SRI)](https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity) hashes.
-
-    * Use [srihash.org](https://www.srihash.org/).
+2. Update the [[CDN Links]].
 
 3. Update the [[API Documentation|API Documentation (v2)]], if applicable.
 
