@@ -17,12 +17,15 @@ By using a remote CDN, it cannot always be guaranteed that the HelloSign Embedde
 
 ## CDN Links
 
-> ⚠️ **Note:** CDN links are currently unavailable. Please check again in a few days!
-
 HelloSign Embedded is also available over HelloSign's global CDN (powered by CloudFront).
 
 * ###### Development (Unminified)
 
+  ```html
+  <script src="https://cdn.hellosign.com/public/js/embedded/v2.0.1/embedded.development.js"></script>
+  ```
+
+  <!--
   ```html
   <script
     src="https://cdn.hellosign.com/public/js/embedded/v2.0.0/embedded.development.js" 
@@ -30,11 +33,17 @@ HelloSign Embedded is also available over HelloSign's global CDN (powered by Clo
     crossorigin="anonymous">
   </script>
   ```
+  -->
 
   The version above is only meant for development, and is not suitable for production. A minified and optimized production version of HelloSign Embedded is available at:
 
 * ###### Production (Minified)
 
+  ```html
+  <script src="https://cdn.hellosign.com/public/js/embedded/v2.0.1/embedded.production.min.js"></script>
+  ```
+
+  <!--
   ```html
   <script
     src="https://cdn.hellosign.com/public/js/embedded/v2.0.0/embedded.production.min.js"
@@ -42,8 +51,11 @@ HelloSign Embedded is also available over HelloSign's global CDN (powered by Clo
     crossorigin="anonymous">
   </script>
   ```
+  -->
 
+<!--
 The `integrity` and `crossorigin` attributes are used for [Subresource Integrity (SRI) checking](https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity). This allows browsers to ensure that resources hosted on third-party servers have not been tampered with. Use of SRI is recommended as a best-practice, whenever libraries are loaded from a third-party source. Read more at [srihash.org](https://srihash.org).
+-->
 
 
 ## Usage
