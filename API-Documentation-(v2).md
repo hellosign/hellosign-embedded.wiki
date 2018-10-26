@@ -37,6 +37,7 @@ Create a new HelloSign Embedded client instance in order to embed a signature re
 
 * `element` *HTMLElement* - The base element for HelloSign Embedded (if it is in the DOM).
 * `isOpen` *boolean* - Whether or not HelloSign Embedded is open.
+* `isReady` *boolean* - Whether or not the HelloSign app has initialized and is ready for signing.
 
 ###### Parameters
 
