@@ -22,7 +22,7 @@ HelloSign Embedded is also available over HelloSign's global CDN (powered by Clo
 * ###### Development (Unminified)
 
   ```html
-  <script src="https://cdn.hellosign.com/public/js/embedded/v2.1.0/embedded.development.js"></script>
+  <script src="https://cdn.hellosign.com/public/js/embedded/v2.1.1/embedded.development.js"></script>
   ```
 
   The version above is only meant for development, and is not suitable for production. A minified and optimized production version of HelloSign Embedded is available at:
@@ -30,7 +30,7 @@ HelloSign Embedded is also available over HelloSign's global CDN (powered by Clo
 * ###### Production (Minified)
 
   ```html
-  <script src="https://cdn.hellosign.com/public/js/embedded/v2.1.0/embedded.production.min.js"></script>
+  <script src="https://cdn.hellosign.com/public/js/embedded/v2.1.1/embedded.production.min.js"></script>
   ```
 
 
