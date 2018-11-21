@@ -591,7 +591,7 @@ client.on('sign', (data) => {
 
 * `whiteLabeling` *Object*
 
-  An object used to customize the signer experience for premium users with white-labeling capabilities.
+  An object used to customize the signer experience for premium users with white-labeling capabilities. White labeling options can be found [here](https://app.hellosign.com/api/reference#WhiteLabeling).
 
 [Back to top]
 
