@@ -65,28 +65,30 @@ When your changes are thoroughly code reviewed and tested, it's time to create a
 
     When a new tag is pushed, Travis will automatically build, test, and then deploy the release to npm and S3. After deployment, Travis will then automatically upload the dist files to a new [HelloSign Embedded Release](../releases) on GitHub.
 
-4. Update the `develop` branch.
+4. Update the `develop` branch in one of two ways:
 
-    ```bash
-    git checkout develop
-    git merge master
-    git push origin develop
-    ```
+    1. Via git:
+      
+        ```bash
+        git checkout develop
+        git merge master
+        git push origin develop
+        ```
 
-    Alternatively, [create a pull request from `master` against `develop` called "Update develop"](https://github.com/hellosign/hellosign-embedded/compare/develop...master?expand=1&title=Update%20develop).
+    2. Or, [create a pull request from `master` against `develop` called "Update develop"](https://github.com/hellosign/hellosign-embedded/compare/develop...master?expand=1&title=Update%20develop).
 
 
 ## Managing Releases
 
-After releasing a new stable version of HelloSign Embedded, it is necessary to update the CDN links and other documentation as well as verify the release was successful by checking the release channels.
+After releasing a new stable version of HelloSign Embedded, it is necessary to verify that the release was successful by checking the various release channels, then update the CDN links and other release-dependent documentation.
 
 1. Verify the release was successful.
 
     * [Npm](https://npmjs.org/package/hellosign-embedded)
     * [GitHub Releases](../releases)
     * CDN
-      * https://cdn.hellosign.com/public/js/embedded/v1.2.3/embedded.development.js
-      * https://cdn.hellosign.com/public/js/embedded/v1.2.3/embedded.production.min.js
+      * https://cdn.hellosign.com/public/js/embedded/v?.?.?/embedded.development.js
+      * https://cdn.hellosign.com/public/js/embedded/v?.?.?/embedded.production.min.js
 
 2. Update the [[CDN Links]].
 
