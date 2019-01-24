@@ -159,6 +159,6 @@ Now that we have the embedded signing URL, we can pass it to HelloSign Embedded 
     });
     ```
 
-    We are using and `testMode: true` here because it is useful when experimenting with the API. With the `testMode` option enabled, domain verification will be skipped allowing you to use HelloSign Embedded on a domain other than the one registered to your API Client.
+    We are using and `testMode: true` here because it is useful when experimenting with the API. With the `testMode` option enabled, domain verification will be skipped allowing you to use HelloSign Embedded on a domain other than the one registered to your API Client (like `localhost`).
 
 4. Congratulations! You just used HelloSign Embedded to embed and open a signature request from within your own webapp!
