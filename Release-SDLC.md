@@ -36,7 +36,7 @@ When your changes are thoroughly code reviewed and tested, it's time to create a
 
 1. Update master.
 
-    * Create a pull request against master from develop.
+    * [Create a pull request against master from develop](https://github.com/hellosign/hellosign-embedded/compare/master...develop?expand=1).
 
 2. Create the release.
 
