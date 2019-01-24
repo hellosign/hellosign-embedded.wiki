@@ -71,13 +71,13 @@ Before you can sign a document using HelloSign Embedded, you first need a docume
         "test_mode": true,
         "title": "My first signature request",
         "requester_email_address": "alice@example.com",
-        [...]
+        ...
         "signatures": [
           {
             "signature_id": "abcdef0123456789abcdef0123456789",
             "signer_email_address": "alice@example.com",
             "signer_name": "Alice",
-            [...]
+            ...
           }
         ]
       }
