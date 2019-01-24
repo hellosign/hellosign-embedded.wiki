@@ -583,6 +583,24 @@ client.on('sign', (data) => {
 
   Default: `false`
 
+* `testMode` *boolean*
+
+  <details>
+    <summary>History</summary>
+    <table>
+      <tr>
+        <th>Version</th>
+        <th>Changes</th>
+      </tr>
+      <tr>
+        <td>v2.2.0</td>
+        <td>Added.</td>
+      </tr>
+    </table>
+  </details>
+
+  Alias of `skipDomainVerification`.
+
 * `timeout` *number*
 
   How long (in milliseconds) to wait for the HelloSign app to initialize before aborting.
