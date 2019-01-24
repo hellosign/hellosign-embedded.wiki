@@ -26,7 +26,7 @@ Before creating a new release, you may first want to publish a number of betas t
 2. Push to GitHub.
 
     ```bash
-    git push origin --follow-tags
+    git push --follow-tags origin
     ```
 
 
@@ -58,8 +58,10 @@ When your changes are thoroughly code reviewed and tested, it's time to create a
     * Push the release and tag to origin.
 
       ```bash
-      git push origin master --follow-tags
+      git push --follow-tags origin master
       ```
+
+      Alternatively, create a pull request from `master` against `develop` called **Update develop**.
 
 3. Your release should now automatically deploy.
 
