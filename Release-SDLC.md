@@ -63,7 +63,7 @@ When your changes are thoroughly code reviewed and tested, it's time to create a
 
 3. Your release should now automatically deploy.
 
-    When a new tag is pushed, Travis will automatically build, test, and then deploy the release to npm and S3. After deployment, Travis will then automatically upload the dist files to new [HelloSign Embedded Release](../releases) on GitHub.
+    When a new tag is pushed, Travis will automatically build, test, and then deploy the release to npm and S3. After deployment, Travis will then automatically upload the dist files to a new [HelloSign Embedded Release](../releases) on GitHub.
 
 4. Update the `develop` branch.
 
