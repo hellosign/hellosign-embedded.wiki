@@ -72,7 +72,7 @@ When your changes are thoroughly code reviewed and tested, it's time to create a
     git merge master
     ```
 
-    Alternatively, create a pull request from `master` against `develop` called **Update develop**.
+    Alternatively, [create a pull request from `master` against `develop` called **Update develop**](https://github.com/hellosign/hellosign-embedded/compare/develop...master?expand=1&title=Update%20develop).
 
 
 ## Managing Releases
