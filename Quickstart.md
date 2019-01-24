@@ -62,6 +62,8 @@ Before you can sign a document using HelloSign Embedded, you first need a docume
       -F 'test_mode=1'
     ```
 
+    **Note:** Your account will *not* be charged for sending requests created via the API with `test_mode=1` (like the one above), however they are not legally binding.
+
 2. Send the request. If all goes well, you should receive a response that looks something like this:
 
     ```
@@ -149,8 +151,7 @@ Now that we have the embedded signing URL, we can pass it to HelloSign Embedded 
 
     ```js
     client.open(signUrl, {
-      debug: true,
-      skipDomainVerification: true
+      testMode: true
     });
 
     client.on('sign', () => {
@@ -158,6 +159,6 @@ Now that we have the embedded signing URL, we can pass it to HelloSign Embedded 
     });
     ```
 
-    We are using `debug: true` and `skipDomainVerification: true` here because they are useful when debugging test signature requests and experimenting with the API. Your account will not be charged for sending requests created via the API with `test_mode=1` (like we did in Step 1 of [Creating the Signature Request](#creating-the-signature-request)), however they are not legally binding.
+    We are using and `testMode: true` here because it is useful when experimenting with the API. With the `testMode` option enabled, domain verification will be skipped allowing you to use HelloSign Embedded on a domain other than the one registered to your API Client.
 
 4. Congratulations! You just used HelloSign Embedded to embed and open a signature request from within your own webapp!
