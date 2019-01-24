@@ -14,6 +14,8 @@
 
 By using a remote CDN, it cannot always be guaranteed that the HelloSign Embedded library will be available. To mitigate risk, we strongly suggest you install our [npm package](https://npmjs.com/package/hellosign-embedded), [download HelloSign Embedded](../releases) manually, or [[compile from source]] on your own.
 
+**Note:** Unfortunately, due to technical limitations, [subresource integrity (SRI)](https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity) validation is not available on our CDN at this time.
+
 
 ## CDN Links
 
@@ -45,9 +47,3 @@ const client = new window.HelloSign({
 
 client.open(signUrl);
 ```
-
-<br/>
-<br/>
-<hr/>
-
-CDN links not up to date? Shoot, we dropped the ball. [Open an issue](https://github.com/hellofax/hellosign-embedded/issues/new?labels=wiki&title=CDN%20links%20out%20of%20date).
