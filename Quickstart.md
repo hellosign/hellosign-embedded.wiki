@@ -62,7 +62,7 @@ Before you can sign a document using HelloSign Embedded, you first need a docume
       -F 'test_mode=1'
     ```
 
-    **Note:** Your account will *not* be charged for sending requests created via the API with `test_mode=1` (like the one above), however they are not legally binding.
+    **Note:** Your account will *not* be charged for sending requests created via the API with `test_mode=1` (like the one above), however these requests are not legally binding.
 
 2. Send the request. If all goes well, you should receive a response that looks something like this:
 
