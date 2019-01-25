@@ -1,4 +1,4 @@
-> ⚠️ **Note:** This article is intended for HelloSign Embedded **v2**. If you are using HelloSign Embedded v1, please refer to [the documentation on our website](https://hellosign.com/api/documentation).
+> ⚠️ **Note:** This article is intended for HelloSign Embedded **v2**. If you are using an older version of HelloSign Embedded, please refer to [the documentation on our website](https://hellosign.com/api/documentation).
 
 <br/>
 
