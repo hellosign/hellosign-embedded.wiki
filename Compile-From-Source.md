@@ -2,8 +2,6 @@
 
 <br/>
 
----
-
 ## How to Compile From Source
 
 There are a number of ways to install HelloSign Embedded: [via npm](//npmjs.org/package/hellosign-embedded), [downloading manually](../releases), or importing from the [[CDN|CDN Links]]. However, if you'd prefer to compile HelloSign Embedded from source instead, simply follow the instructions below.
