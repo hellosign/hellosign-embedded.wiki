@@ -53,7 +53,7 @@ When your changes are thoroughly code reviewed and tested, it's time to create a
       npm run release
       ```
 
-      This script generates the release by aliasing [Standard Version](https://github.com/conventional-changelog/standard-version) which utilizes [Conventional Changelog](https://github.com/conventional-changelog/conventional-changelog) to automatically compile [properly-formatted](https://conventionalcommits.org/) git metadata and update the Changelog.
+      This script generates the release by aliasing [Standard Version](https://github.com/conventional-changelog/standard-version) which utilizes [Conventional Changelog](https://github.com/conventional-changelog/conventional-changelog) to automatically update the Changelog by compiling [properly-formatted](https://conventionalcommits.org/) git metadata.
 
       To release with a specific version, use the `--release-as` flag.
 
