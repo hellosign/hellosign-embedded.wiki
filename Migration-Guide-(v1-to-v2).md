@@ -76,7 +76,7 @@ From a high level, there are a few notable differences between v1 and v2:
 
 * **The `height` option has been removed.**
 
-  The HelloSign Embedded iFrame now defaults to 100% height. To change it's height, just change the height of it container.
+  The HelloSign Embedded iFrame now defaults to 100% height. To change it's height, just change the height of it's container.
 
 * **The `open()` method now takes two arguments.**
 
