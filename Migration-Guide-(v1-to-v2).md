@@ -116,7 +116,6 @@ HelloSign.init(clientId);
 
 HelloSign.open({
   url,
-  debug: true,
   skipDomainVerification: true,
   messageListener(evtData) {
     if (eventData.event == HelloSign.EVENT_SIGNED) {
@@ -131,7 +130,6 @@ HelloSign.open({
 const client = new HelloSign({ clientId });
 
 client.open(url, {
-  debug: true,
   skipDomainVerification: true
 });
 
