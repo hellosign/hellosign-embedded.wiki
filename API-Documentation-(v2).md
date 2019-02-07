@@ -27,21 +27,48 @@ Create a new HelloSign Embedded client instance in order to embed a signature re
 
 ###### Static Properties
 
-* `classNames` *Object* - An enum of class names used by HelloSign Embedded. 
-* `events` *Object* - An enum of events emitted by a HelloSign Embedded client instance.
-* `locales` *Object* - An enum of locale codes supported by HelloSign.
-* `messages` *Object* - An enum of window event message types sent by the HelloSign app.
-* `version` *string* - The current version of HelloSign Embedded.
+* `classNames` *Object*
+
+  > An enum of class names used by HelloSign Embedded. 
+
+* `events` *Object*
+
+  > An enum of events emitted by a HelloSign Embedded client instance.
+
+* `locales` *Object*
+
+  > An enum of locale codes supported by HelloSign.
+
+* `messages` *Object*
+
+  > An enum of window event message types sent by the HelloSign app.
+
+* `version` *string*
+
+  > The current version of HelloSign Embedded.
+
 
 ###### Instance Properties
 
-* `element` *HTMLElement* - The base element for HelloSign Embedded (if it is in the DOM).
-* `isOpen` *boolean* - Whether or not HelloSign Embedded is open.
-* `isReady` *boolean* - Whether or not the HelloSign app has initialized and is ready for signing.
+* `element` *HTMLElement*
+
+  > The base element for HelloSign Embedded (if it is in the DOM).
+
+* `isOpen` *boolean*
+
+  > Whether or not HelloSign Embedded is open.
+
+* `isReady` *boolean*
+
+  > Whether or not the HelloSign app has initialized and is ready for signing.
+
 
 ###### Parameters
 
-* `options` *Object* (optional) - See [Type: Options](#type-options).
+* `options` *Object* (optional)
+
+  > See [Type: Options](#type-options).
+
 
 ###### Examples
 
@@ -81,8 +108,14 @@ Emits [`open`](#event-open).
 
 ###### Parameters
 
-* `url` *string* - The url to open with HelloSign Embedded.
-* `options` *Object* (optional) - See [Type: Options](#type-options).
+* `url` *string*
+
+  > The url to open with HelloSign Embedded.
+
+* `options` *Object* (optional)
+
+  > See [Type: Options](#type-options).
+
 
 ###### Examples
 
@@ -260,12 +293,27 @@ Emitted when the user creates the signature request template.
 
 ###### Data
 
-* `templateId` *string* - The template ID.
+* `templateId` *string*
+
+  > The template ID.
+
 * `templateInfo` *Object*
-  * `title` *string* - The signature request template title.
-  * `message` *string* - The signature request template message.
-  * `signerRoles` *SignerRole[]* - The signature request template signer roles. See [Type: SignerRole](#type-signerrole).
-  * `ccRoles` *string[]* - The signature request template CC roles.
+  * `title` *string*
+
+    > The signature request template title.
+
+  * `message` *string*
+
+    > The signature request template message.
+
+  * `signerRoles` *SignerRole[]*
+
+    > The signature request template signer roles. See [Type: SignerRole](#type-signerrole).
+
+  * `ccRoles` *string[]*
+
+    > The signature request template CC roles.
+
 
 ###### Example
 
@@ -285,8 +333,14 @@ Emitted when the user declines the signature request by selecting "decline" from
 
 ###### Data
 
-* `signatureId` *string* - The signature ID.
-* `reason` *string* - The reason given by the user why the signature request was declined.
+* `signatureId` *string*
+
+  > The signature ID.
+
+* `reason` *string*
+
+  > The reason given by the user why the signature request was declined.
+
 
 ###### Example
 
@@ -306,8 +360,14 @@ Emitted when the HelloSign app encounters an error.
 
 ###### Data
 
-* `signatureId` *string* - The signature ID.
-* `code` *number* - The error code.
+* `signatureId` *string*
+
+  > The signature ID.
+
+* `code` *number*
+
+  > The error code.
+
 
 ###### Example
 
@@ -346,8 +406,14 @@ Emitted when HelloSign Embedded has received a [cross-origin window message](htt
 
 ###### Data
 
-* `type` *string* - The window event message type. See [`HelloSign.messages`](#static-properties).
-* `payload` *?Object* - Data relevant to the window message event, if applicable. Not all window message events will contain a payload.
+* `type` *string*
+
+  > The window event message type. See [`HelloSign.messages`](#static-properties).
+
+* `payload` *?Object*
+
+  > Data relevant to the window message event, if applicable. Not all window message events will contain a payload.
+
 
 ###### Example
 
@@ -369,8 +435,14 @@ Emitted when the HelloSign Embedded window has opened.
 
 ###### Data
 
-* `url` *string* - The original URL.
-* `iFrameUrl` *string* - The final URL that will be embedded into the iFrame.
+* `url` *string*
+
+  > The original URL.
+
+* `iFrameUrl` *string*
+
+  > The final URL that will be embedded into the iFrame.
+
 
 ###### Example
 
@@ -392,7 +464,10 @@ Emitted when the HelloSign app embedded in the iFrame has initialized and the si
 
 ###### Data
 
-* `signatureId` *string* - The signature ID.
+* `signatureId` *string*
+
+  > The signature ID.
+
 
 ###### Example
 
@@ -412,10 +487,22 @@ Emitted when the user reassigns the signature request by selecting "reassign" fr
 
 ###### Data
 
-* `signatureId` *string* - The signature ID.
-* `name` *string* - The name of the reassignee.
-* `email` *string* - The email of the reassignee.
-* `reason` *string* - The reason given by the user why the signature request was reassigned.
+* `signatureId` *string*
+
+  > The signature ID.
+
+* `name` *string*
+
+  > The name of the reassignee.
+
+* `email` *string*
+
+  > The email of the reassignee.
+
+* `reason` *string*
+
+  > The reason given by the user why the signature request was reassigned.
+
 
 ###### Example
 
@@ -435,12 +522,27 @@ Emitted when the user sends the signature request.
 
 ###### Data
 
-* `signatureRequestId` *string* - The signature request ID.
+* `signatureRequestId` *string*
+
+  > The signature request ID.
+
 * `signatureRequestInfo` *Object*
-  * `title` *string* - The signature request title.
-  * `message` *string* - The signature request message.
-  * `signatures` *Signature[]* - The signature request signatures. See [Type: Signature](#type-signature).
-  * `ccEmailAddresses` *string[]* - The signature request CC emails.
+  * `title` *string*
+
+    > The signature request title.
+
+  * `message` *string*
+
+    > The signature request message.
+
+  * `signatures` *Signature[]*
+
+    > The signature request signatures. See [Type: Signature](#type-signature).
+
+  * `ccEmailAddresses` *string[]*
+
+    > The signature request CC emails.
+
 
 ###### Example
 
@@ -460,7 +562,10 @@ Emitted when the user signs the signature request.
 
 ###### Data
 
-* `signatureId` *string* - The signature ID.
+* `signatureId` *string*
+
+  > The signature ID.
+
 
 ###### Example
 
@@ -481,15 +586,15 @@ client.on('sign', (data) => {
 
 * `signer_name` *string*
 
-  The signer's name.
+  > The signer's name.
   
 * `signer_email_address` *string*
 
-  The signer's email address. This is the email where the signature request will be sent to.
+  > The signer's email address. This is the email where the signature request will be sent to.
 
 * `order` *?number*
 
-  The signer's position within a signature request. If there are multiple signers assigned to a signature request and order is enforced, all signers will be given a place in line. May be `null`.
+  > The signer's position within a signature request. If there are multiple signers assigned to a signature request and order is enforced, all signers will be given a place in line. May be `null`.
 
 [Back to top]
 
@@ -502,11 +607,11 @@ client.on('sign', (data) => {
 
 * `name` *string*
 
-  The role name.
+  > The role name.
   
 * `order` *number*
 
-  The role order.
+  > The role order.
 
 [Back to top]
 
@@ -532,56 +637,57 @@ client.on('sign', (data) => {
       </tr>
     </table>
   </details>
+  <br/>
 
-  Whether or not to allow the user to cancel the signature request by showing a close button.
-
-  Default: `true`
+  > Whether or not to allow the user to cancel the signature request by showing a close button.
+  >
+  > Default: `true`
 
 * `clientId` *string*
 
-  The client ID for your API app.
-
-  **Note:** This must be specified in at least one place: either when instantiating a new [HelloSign Embedded](#class-hellosign) client, or in the `options` of [`client.open()`](#open).
+  > The client ID for your API app.
+  >
+  > **Note:** This must be specified in at least one place: either when instantiating a new [HelloSign Embedded](#class-hellosign) client, or in the `options` of [`client.open()`](#open).
 
 * `container` *HTMLElement*
 
-  An HTML element in the DOM which the embedded signature request iFrame will be appended to. By default, HelloSign Embedded will open in a modal.
+  > An HTML element in the DOM which the embedded signature request iFrame will be appended to. By default, HelloSign Embedded will open in a modal.
 
 * `debug` *boolean*
 
-  Whether or not to display debug information in the console from the HelloSign app.
-
-  Default: `false`
+  > Whether or not to display debug information in the console from the HelloSign app.
+  >
+  > Default: `false`
 
 * `hideHeader` *boolean*
 
-  Whether or not to hide the signature request header. Only honored for customers with embedded branding.
-
-  Default: `false`
+  > Whether or not to hide the signature request header. Only honored for customers with embedded branding.
+  >
+  > Default: `false`
 
 * `locale` *string*
 
-  The code for the language to use in the embedded request. Use `HelloSign.locales` to view an enumerable of supported locale codes.
-
-  Default: `"en_US"`
+  > The code for the language to use in the embedded request. Use `HelloSign.locales` to view an enumerable of supported locale codes.
+  >
+  > Default: `"en_US"`
 
 * `redirectTo` *string*
 
-  A URL pointing to where to redirect to after the embedded signature request has been completed by the user.
+  > A URL pointing to where to redirect to after the embedded signature request has been completed by the user.
 
 * `requestingEmail` *string*
 
-  The email of the account issuing the signature request.
-
-  **Note:** This option is only necessary for *Me and Others* type signature requests. If it is required, either specify when instantiating a new [HelloSign Embedded](#class-hellosign) client, or in the `options` of [`client.open()`](#open).
+  > The email of the account issuing the signature request.
+  >
+  > **Note:** This option is only necessary for *Me and Others* type signature requests. If it is required, either specify when instantiating a new [HelloSign Embedded](#class-hellosign) client, or in the `options` of [`client.open()`](#open).
 
 * `skipDomainVerification` *boolean*
 
-  Whether or not to skip domain verification. Useful for testing signature requests on developer domains that don't match the API app's domain (like `localhost`).
-
-  **Note:** Only honored if the signature request was created via the API with `test_mode=1`.
-
-  Default: `false`
+  > Whether or not to skip domain verification. Useful for testing signature requests on developer domains that don't match the API app's domain (like `localhost`).
+  >
+  > **Note:** Only honored if the signature request was created via the API with `test_mode=1`.
+  >
+  > Default: `false`
 
 * `testMode` *boolean*
 
@@ -598,18 +704,19 @@ client.on('sign', (data) => {
       </tr>
     </table>
   </details>
+  <br/>
 
-  Alias of `skipDomainVerification`.
+  > Alias of `skipDomainVerification`.
 
 * `timeout` *number*
 
-  How long (in milliseconds) to wait for the HelloSign app to initialize before aborting.
-
-  Default: `30000` (30 seconds)
+  > How long (in milliseconds) to wait for the HelloSign app to initialize before aborting.
+  >
+  > Default: `30000` (30 seconds)
 
 * `whiteLabeling` *Object*
 
-  An object used to customize the signer experience for premium users with white-labeling capabilities. White labeling options can be found [here](https://app.hellosign.com/api/reference#WhiteLabeling).
+  > An object used to customize the signer experience for premium users with white-labeling capabilities. White labeling options can be found [here](https://app.hellosign.com/api/reference#WhiteLabeling).
 
 [Back to top]
 
