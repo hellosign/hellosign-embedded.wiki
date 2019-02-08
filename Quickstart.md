@@ -147,6 +147,8 @@ Now that we have the embedded signing URL, we can pass it to HelloSign Embedded 
     // ...
     ```
 
+    If you're confused or having trouble, you should know that we have a repo dedicated to getting started with HelloSign Embedded with a variety of different build/module systems. [Take a look](https://github.com/hellosign/hellosign-embedded-starters)!
+
 3. With your **embedded signing URL** (`signUrl`) handy, call `client.open()` to display the HelloSign Embedded iFrame to the user.
 
     ```js
