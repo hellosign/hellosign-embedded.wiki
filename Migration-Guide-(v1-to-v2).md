@@ -53,7 +53,7 @@ From a high level, there are a few notable differences between v1 and v2:
 
 * **The `messageListener` option has been removed.**
 
-  Instead the `client` instance emits a number of events. See [[API Documentation|API Documentation (v2)]] for more information.
+  Instead the `client` instance emits a number of events. See [[API Documentation|API Documentation (v2)#events]] for more information.
 
   ```diff
   - HelloSign.open({
