@@ -96,8 +96,8 @@ After releasing a new stable version of HelloSign Embedded, it is necessary to v
       * https://cdn.hellosign.com/public/js/embedded/v?.?.?/embedded.development.js
       * https://cdn.hellosign.com/public/js/embedded/v?.?.?/embedded.production.min.js
 
-2. Update the [[CDN Links]].
+2. Update the [CDN Links](https://github.com/hellosign/hellosign-embedded/wiki/CDN-Links/_edit).
 
-3. Update the [[API Documentation|API Documentation (v2)]], if applicable.
+3. Update the [API Documentation](https://github.com/hellosign/hellosign-embedded/wiki/API-Documentation-%28v2%29/_edit), if applicable.
 
-4. Update the [[Release Schedule]], if applicable.
+4. Update the [Release Schedule](https://github.com/hellosign/hellosign-embedded/wiki/Release-Schedule/_edit), if applicable.
