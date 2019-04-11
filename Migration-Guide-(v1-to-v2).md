@@ -72,7 +72,7 @@ From a high level, there are a few notable differences between v1 and v2:
 
 * **The `uxVersion` option has been removed.**
 
-  It was a hack needed to support multiple versions of HelloSign Embedded. It is now deprecated.
+  It was a stop-gap solution needed to support multiple versions of HelloSign Embedded. It is now deprecated.
 
 * **The `height` option has been removed.**
 
