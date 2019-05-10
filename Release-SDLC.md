@@ -36,7 +36,7 @@ When your changes are thoroughly code reviewed and tested, it's time to create a
 
 1. Update master.
 
-    * [Create a pull request against master from develop](https://github.com/hellosign/hellosign-embedded/compare/master...develop?expand=1).
+    * [Create a pull request against master from develop](https://github.com/hellosign/hellosign-embedded/compare/master...develop?expand=1&title=Develop%20-%3E%20Master).
 
 2. Create the release.
 
@@ -82,7 +82,6 @@ When your changes are thoroughly code reviewed and tested, it's time to create a
         ```
 
     2. Or, [create a pull request from `master` against `develop` called "Update develop"](https://github.com/hellosign/hellosign-embedded/compare/develop...master?expand=1&title=Update%20develop).
-
 
 ## Managing Releases
 
