@@ -13,9 +13,11 @@
 
 ## Introduction
 
-This quickstart guide will walk you through creating a signature request via HelloSign's API, obtaining its embedded signing URL, and then opening the embedded signature request in your own webapp using the HelloSign Embedded library. If this all seems like too much work and you just want to see how HelloSign Embedded works, you can give HelloSign Embedded v2 a shot without having to make any API calls or write any code by checking out our [Embedded Testing Tool](https://app.hellosign.com/api/embeddedTestV2). Just click the "Get Sample Document" button and we'll do all the work for you.
+This quickstart guide will walk you through creating a signature request via HelloSign's API, obtaining its embedded signing URL, and then opening the embedded signature request in your own webapp using the HelloSign Embedded library.
 
-Before we begin, make sure you have all the necessary prerequisites:
+If this all seems like too much work and you just want to see how HelloSign Embedded works, you can give HelloSign Embedded v2 a shot without having to make any API calls or write any code by checking out our [Embedded Testing Tool](https://app.hellosign.com/api/embeddedTestV2). Just click the "Get Sample Document" button and we'll do all the work for you.
+
+But if you want to continue here, make sure you have all the necessary prerequisites:
 
 ## Prerequisites
 
