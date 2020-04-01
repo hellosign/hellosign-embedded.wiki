@@ -45,5 +45,7 @@ const client = new window.HelloSign({
   clientId: 'Your client ID'
 });
 
+// ...
+
 client.open(signUrl);
 ```
