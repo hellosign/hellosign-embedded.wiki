@@ -6,7 +6,6 @@ Below you will find links to the API documentation, frequently asked questions, 
 * [[Quickstart]]
 * [[API Documentation (v2)]]
 * [Changelog](../blob/master/CHANGELOG.md)
-* [[License]]
 
 <hr/>
 
