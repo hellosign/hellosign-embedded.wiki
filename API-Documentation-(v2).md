@@ -684,7 +684,7 @@ client.on('sign', (data) => {
 
   > The code for the language to use in the embedded request. Use `HelloSign.locales` to view an enumerable of supported locale codes.
   >
-  > Default: `"en_US"`
+  > Default: `"en-US"`
 
 * `redirectTo` *string*
 
