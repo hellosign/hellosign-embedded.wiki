@@ -109,8 +109,8 @@ From a high level, there are a few notable differences between v1 and v2:
       ```js
       function launchEmebbeded(url) {
         client.once('open', () => {
-          console.log('client opened');
           client.off('open');
+          console.log('client opened');
         });
 
         client.open(url);
