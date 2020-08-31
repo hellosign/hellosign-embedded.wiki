@@ -104,7 +104,22 @@ From a high level, there are a few notable differences between v1 and v2:
       launchEmbedded(url);
       ```
 
-  2. Use `once()` instead of `on()`, which creates an an event listener which is only called once, and then discarded.
+  1. Unbind event listeners once they've been called.
+
+      ```js
+      function launchEmebbeded(url) {
+        client.once('open', () => {
+          console.log('client opened');
+          client.off('open');
+        });
+
+        client.open(url);
+      }
+
+      launchEmbedded(url);
+      ```
+
+  1. Use `once()` instead of `on()`, which creates an an event listener which is only called once, and then discarded.
 
       ```js
       function launchEmebbeded(url) {
