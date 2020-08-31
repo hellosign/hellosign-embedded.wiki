@@ -83,7 +83,7 @@ From a high level, there are a few notable differences between v1 and v2:
     client.open(url);
   }
 
-  launchEmbedded();
+  launchEmbedded(url);
   ```
 
   The reason why the above is not ideal, is because if your app can call `client.open()` more than once, the `'open'` event listener will be applied twice. In the example above, if `launchEmebedded()` is called a second time, then `"client opened"` will be logged two more times, a total of three times. Further, calling `launchEmbedded()` a third time will log `"client opened"` a total of six times, despite only having been opened three times.
@@ -101,10 +101,10 @@ From a high level, there are a few notable differences between v1 and v2:
         client.open(url);
       }
 
-      launchEmbedded();
+      launchEmbedded(url);
       ```
 
-  2. Use `once()` instead of `on()`, which is an event listener which will only be called once, and then discarded.
+  2. Use `once()` instead of `on()`, which creates an an event listener which is only called once, and then discarded.
 
       ```js
       function launchEmebbeded(url) {
@@ -115,7 +115,7 @@ From a high level, there are a few notable differences between v1 and v2:
         client.open(url);
       }
 
-      launchEmbedded();
+      launchEmbedded(url);
       ```
 
 * **The `uxVersion` option has been removed.**
