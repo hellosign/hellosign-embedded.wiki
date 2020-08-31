@@ -88,7 +88,7 @@ From a high level, there are a few notable differences between v1 and v2:
 
   The reason why the above is not ideal, is because if your app can call `client.open()` more than once, the `'open'` event listener will be applied twice. In the example above, if `launchEmebedded()` is called a second time, then `"client opened"` will be logged two more times, a total of three times. Further, calling `launchEmbedded()` a third time will log `"client opened"` a total of six times, despite only having been opened three times.
 
-  To avoid this, there are two ideal solutions:
+  To avoid this, there are few ideal solutions:
 
   1. Disconnect your event listeners from your `client.open()` calls:
 
@@ -119,7 +119,7 @@ From a high level, there are a few notable differences between v1 and v2:
       launchEmbedded(url);
       ```
 
-  1. Use `once()` instead of `on()`, which creates an an event listener which is only called once, and then discarded.
+  1. Essentially equivalent to the above, use `once()` instead of `on()`, which creates an an event listener which is only called once, and then discarded.
 
       ```js
       function launchEmebbeded(url) {
