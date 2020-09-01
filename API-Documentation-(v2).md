@@ -732,7 +732,6 @@ client.on('sign', (data) => {
       </tr>
     </table>
   </details>
-  <br/>
 
   > Alias of `skipDomainVerification`.
 
