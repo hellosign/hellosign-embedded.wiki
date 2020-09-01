@@ -639,7 +639,7 @@ client.on('sign', (data) => {
 
 * `allowCancel` *boolean*
 
-    <details>
+  <details>
     <summary>History</summary>
     <table>
       <tr>
@@ -652,7 +652,6 @@ client.on('sign', (data) => {
       </tr>
     </table>
   </details>
-  <br/>
 
   > Whether or not to allow the user to cancel the signature request by showing a close button.
   >
@@ -682,9 +681,23 @@ client.on('sign', (data) => {
 
 * `locale` *string*
 
-  > The code for the language to use in the embedded request. Use `HelloSign.locales` to view an enumerable of supported locale codes.
+  <details>
+    <summary>History</summary>
+    <table>
+      <tr>
+        <th>Version</th>
+        <th>Changes</th>
+      </tr>
+      <tr>
+        <td>v2.9.0</td>
+        <td>The default value was removed. In older versions of HelloSign Embedded, if no <code>locale</code> was specified, then HelloSign Embedded would default to <code>en-US</code>. This was removed so that that web app can be used to determine an appropriate locale based on the user's default browser settings.</td>
+      </tr>
+    </table>
+  </details>
+
+  > The code for the language to use in the embedded request. Use `HelloSign.locales` to view an enumerable of supported locale codes. If this option is omitted, then the HelloSign web app will attempt to use the language defined by the user's default browser settings. If the language is not supported, then the web app will fall back to English.
   >
-  > Default: `"en-US"`
+  > **Note:** Czech (`cs-CZ`) is only supported in Embedded Signing.
 
 * `redirectTo` *string*
 
