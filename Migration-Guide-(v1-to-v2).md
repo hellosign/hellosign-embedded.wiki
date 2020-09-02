@@ -156,6 +156,16 @@ From a high level, there are a few notable differences between v1 and v2:
   + });
   ```
 
+* **The `viewport` meta tag is no longer automatically added to the document head.**
+
+  In older versions of HelloSign Embedded, the following tag was automatically added to the `<head>` of the document.
+
+  ```html
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  ```
+
+  This meta tag forces your website to be mobile friendly so that HelloSign Embedded renders properly on mobile devices. We decided that injecting meta tags into your document's head was bad practice, and instead the onus of making a website responsive on mobile should fall on the website developer, rather than our library. If you want your users to have a nice experience signing when on a mobile device, simply adding the above tag to your `<head>` should do the trick.
+
 * **A few options have been renamed.**
 
   * `userCulture` is now `locale`
