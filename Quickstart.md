@@ -21,7 +21,7 @@ But if you want to continue here, make sure you have all the necessary prerequis
 
 ## Prerequisites
 
-* A [HelloSign.com](https://hellosign.com) account (they're free!).
+* A [HelloSign.com](https://app.hellosign.com/account/signUp) account (they're free!).
 
 * An API app. You can create one [here](https://app.hellosign.com/oauth/createAppForm).
 
