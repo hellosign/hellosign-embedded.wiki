@@ -164,7 +164,7 @@ From a high level, there are a few notable differences between v1 and v2:
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   ```
 
-  This meta tag forces your website to be mobile friendly so that HelloSign Embedded renders properly on mobile devices. We decided that injecting meta tags into your document's head was bad practice, and instead the onus of making a website responsive on mobile should fall on the website developer, rather than our library. If you want your users to have a nice experience signing when on a mobile device, simply adding the above tag to your `<head>` should do the trick.
+  This meta tag forces your website to be mobile friendly so that HelloSign Embedded renders properly on mobile devices. We decided that injecting meta tags into your document's head was bad practice, and instead the onus of making a website responsive on mobile should fall to the website developer, rather than a  3rd-party library like HelloSign Embedded. If you want your users to have a nice experience signing when on a mobile device, simply adding the above tag to your `<head>` should do the trick.
 
 * **A few options have been renamed.**
 
