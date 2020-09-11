@@ -100,7 +100,7 @@ Before you can sign a document using HelloSign Embedded, you first need a docume
       -u 'YOUR API KEY:'
     ```
 
-    It should look something like this:
+    It should look something like this (be sure to include the `:` at the end!):
 
     ```
     curl 'https://api.hellosign.com/v3/embedded/sign_url/abcdef0123456789abcdef0123456789' \
