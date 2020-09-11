@@ -70,20 +70,20 @@ It's important to note that you may test the API as much as you'd like for free 
 
 2. Send the request. If all goes well, you should receive a response that looks something like this:
 
-    ```
+    ```js
     {
       "signature_request": {
         "signature_request_id": "abcdef0123456789abcdef0123456789abcdef01",
         "test_mode": true,
         "title": "My first signature request",
         "requester_email_address": "alice@example.com",
-        ...
+        // ...
         "signatures": [
           {
             "signature_id": "abcdef0123456789abcdef0123456789",
             "signer_email_address": "alice@example.com",
             "signer_name": "Alice",
-            ...
+            // ...
           }
         ]
       }
@@ -97,21 +97,21 @@ It's important to note that you may test the API as much as you'd like for free 
     Copy the code below and, like before, be sure to replace some fields with your own information (and include the `:` at the end of your API key!).
 
 
-    ```
+    ```bash
     curl 'https://api.hellosign.com/v3/embedded/sign_url/SIGNATURE ID' \
       -u 'YOUR API KEY:'
     ```
 
     It should look something like this:
 
-    ```
+    ```bash
     curl 'https://api.hellosign.com/v3/embedded/sign_url/abcdef0123456789abcdef0123456789' \
       -u 'abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789:'
     ```
 
 4. Send the request. If all goes well, you should receive a response that looks something like this:
 
-    ```
+    ```js
     {
       "embedded": {
         "sign_url": "https://app.hellosign.com/editor/embeddedSign?signature_id=abcdef0123456789abcdef0123456789&token=abcdef0123456789abcdef0123456789",
@@ -129,7 +129,7 @@ Now that we have the embedded signing URL, we can pass it to HelloSign Embedded 
 
 1. Install the [HelloSign Embedded library](https://npmjs.com/package/hellosign-embedded) via [npm](https://npmjs.com/).
 
-    ```
+    ```bash
     npm install hellosign-embedded
     ```
 
