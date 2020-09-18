@@ -75,7 +75,7 @@ From a high level, there are a few notable differences between v1 and v2:
   Here is an example of code to avoid:
 
   ```js
-  function launchEmebbeded(url) {
+  function launchHelloSign(url) {
     client.on('open', () => {
       console.log('client opened');
     });
@@ -83,10 +83,10 @@ From a high level, there are a few notable differences between v1 and v2:
     client.open(url);
   }
 
-  launchEmbedded(url);
+  launchHelloSign(url);
   ```
 
-  The reason why the above is not ideal, is because if your app can call `client.open()` more than once, the `'open'` event listener will be applied twice. In the example above, if `launchEmebedded()` is called a second time, then `"client opened"` will be logged two more times, a total of three times. Further, calling `launchEmbedded()` a third time will log `"client opened"` a total of six times, despite only having been opened three times.
+  The reason why the above is not ideal, is because if your app can call `client.open()` more than once, the `'open'` event listener will be applied twice. In the example above, if `launchHelloSign()` is called a second time, then `"client opened"` will be logged two more times, a total of three times. Further, calling `launchHelloSign()` a third time will log `"client opened"` a total of six times, despite only having been opened three times.
 
   To avoid this, there are few ideal solutions:
 
@@ -97,17 +97,17 @@ From a high level, there are a few notable differences between v1 and v2:
         console.log('client opened');
       });
 
-      function launchEmebbeded(url) {
+      function launchHelloSign(url) {
         client.open(url);
       }
 
-      launchEmbedded(url);
+      launchHelloSign(url);
       ```
 
   1. Unbind event listeners once they've been called.
 
       ```js
-      function launchEmebbeded(url) {
+      function launchHelloSign(url) {
         client.once('open', () => {
           client.off('open');
           console.log('client opened');
@@ -116,13 +116,13 @@ From a high level, there are a few notable differences between v1 and v2:
         client.open(url);
       }
 
-      launchEmbedded(url);
+      launchHelloSign(url);
       ```
 
   1. Essentially equivalent to the above, use `once()` instead of `on()`, which creates an an event listener which is only called once, and then discarded.
 
       ```js
-      function launchEmebbeded(url) {
+      function launchHelloSign(url) {
         client.once('open', () => {
           console.log('client opened');
         });
@@ -130,7 +130,7 @@ From a high level, there are a few notable differences between v1 and v2:
         client.open(url);
       }
 
-      launchEmbedded(url);
+      launchHelloSign(url);
       ```
 
 * **The `uxVersion` option has been removed.**
