@@ -289,7 +289,7 @@ client.on('close', () => {
 
 ### Event: 'createTemplate'
 
-Emitted when the user creates the signature request template.
+Emitted when the user has finished the template creation flow and it has been sent to HelloSign for processing. **Note:** the template might not be ready to use immediately. Before using a newly-created template, it is recommended that you first use the HelloSign SDK to determine the status of the template.
 
 ###### Data
 
