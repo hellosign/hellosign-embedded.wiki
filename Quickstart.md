@@ -135,7 +135,7 @@ Now that we have the embedded signing URL, we can pass it to HelloSign Embedded 
 
 2. Import HelloSign Embedded into your frontend app and instantiate a new HelloSign Embedded client with your API app's **Client ID**.
 
-    **Note:** Avoid instantiating a new HelloSign Embedded client more than once, as this might lead to unexpected behavior and memory leaks. A common mistake is to instantiate a new client inside a click handler which is often called more than once. Instead, instance HelloSign Embedded at the entry point to your application, or in a `componentDidMount`.
+    **Note:** Avoid instantiating a new HelloSign Embedded client more than once, as this might lead to unexpected behavior and memory leaks. A common mistake is to instantiate a new client inside a click handler which is often called multiple times. Instead, instance HelloSign Embedded at the entry point to your application, or in a `componentDidMount`.
 
     ```js
     import HelloSign from 'hellosign-embedded';
