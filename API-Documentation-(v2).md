@@ -745,6 +745,12 @@ client.on('sign', (data) => {
 
   > An object used to customize the signer experience for premium users with white-labeling capabilities. White labeling options can be found [here](https://app.hellosign.com/api/reference#WhiteLabeling).
 
+* `allowViewportOverride` *boolean*
+
+  > Allows HelloSign Embedded to override the viewport meta tag, if there is one, to improve behavior on small screens.
+  >
+  > Default: `false`
+
 [Back to top]
 
 
