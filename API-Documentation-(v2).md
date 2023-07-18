@@ -747,6 +747,20 @@ client.on('sign', (data) => {
 
 * `allowViewportOverride` *boolean*
 
+  <details>
+    <summary>History</summary>
+    <table>
+      <tr>
+        <th>Version</th>
+        <th>Changes</th>
+      </tr>
+      <tr>
+        <td>v2.11.0</td>
+        <td>Added.</td>
+      </tr>
+    </table>
+  </details>
+
   > Allows HelloSign Embedded to override the viewport meta tag, if there is one, to improve behavior on small screens.
   >
   > Default: `false`
